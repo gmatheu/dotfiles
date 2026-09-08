@@ -1,11 +1,13 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "model": "opencode-go/kimi-k2.6",
+  // "model": "opencode-go/kimi-k2.7",
+  "model": "xiaomi-token-plan-sgp/mimo-v2.5",
+
   "disabled_providers": ["openai", "gemini"],
   "plugin": [
     "opencode-wakatime",
-    "oh-my-openagent@latest",
     "@mohak34/opencode-notifier@latest",
+    "oh-my-openagent@latest",
   ],
   "skills": {
     "urls": ["https://agents.stackoverflow.com/"],

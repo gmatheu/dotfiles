@@ -1,0 +1,35 @@
+theme:
+  dark: titanium
+  light: light
+modelRoles:
+  default: xiaomi-token-plan-sgp/mimo-v2.5-pro:medium
+  smol: opencode-go/kimi-k2.6
+  commit: opencode-go/glm-5.3-flash
+defaultThinkingLevel: medium
+steeringMode: one-at-a-time
+followUpMode: one-at-a-time
+interruptMode: immediate
+hideThinkingBlock: false
+disabledProviders:
+  []
+disabledExtensions:
+  []
+compaction:
+  enabled: true
+  reserveTokens: 16384
+  keepRecentTokens: 20000
+skills:
+  enabled: true
+retry:
+  enabled: true
+  maxRetries: 3
+  baseDelayMs: 2000
+terminal:
+  showImages: true
+secrets:
+  enabled: true
+setupVersion: 2
+startup:
+  changelogMode: expanded
+composer:
+  shape: box

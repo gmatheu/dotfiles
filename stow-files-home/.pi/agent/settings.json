@@ -1,0 +1,9 @@
+{
+  "defaultModel": "kimi-k2.7-code",
+  "defaultProvider": "opencode-go",
+  "packages": [
+    "npm:@ollama/pi-web-search"
+  ],
+  "lastChangelogVersion": "0.85.1",
+  "theme": "dark"
+}
