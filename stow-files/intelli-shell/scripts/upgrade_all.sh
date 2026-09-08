@@ -7,7 +7,8 @@ declare -A UPGRADERS=(
 	["eget"]="eget --upgrade-all"
 	["flatpak"]="flatpak upgrade -y"
 	["snap"]="sudo snap refresh"
-	["mise"]="mise upgrade -- --all"
+	["mise"]="mise upgrade"
+	["bun"]="bun update -g"
 )
 
 # Prepare items for fzf
