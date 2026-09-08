@@ -34,10 +34,14 @@ _cache_completion() {
 #ln-remote-chunk:end
 
 if command -v workz &>/dev/null; then
-  eval "$(workz init zsh)"
+  eval "$(workz shell-init zsh)"
   alias wz=workz
 fi
 _cache_completion omp omp completions zsh
+
+if command -v mise &>/dev/null; then
+  eval "$(mise activate zsh)"
+fi
 
 if command -v pyenv &>/dev/null; then
   export PYENV_ROOT="$HOME/.pyenv"
@@ -45,7 +49,7 @@ if command -v pyenv &>/dev/null; then
   # Lazy-load pyenv - only initialize when first needed (~50-100ms savings)
   _pyenv_lazy_init() {
     unset -f pyenv
-    eval "$(command pyenv init - zsh)"
+    eval "$(command pyenv init - zsh --no-rehash)"
     # _cache_completion pyenv pyenv init - zsh
     eval "$(command pyenv virtualenv-init -)"
   }
@@ -62,3 +66,8 @@ _cache_completion gh gh completion -s zsh
 _cache_completion rustup rustup completions zsh
 # _cache_completion cargo rustup completions zsh cargo
 _cache_completion docker docker completion zsh
+
+_make_rules_completion() {
+  complete -W "$(grep -E '^[a-zA-Z0-9_-]+:' Makefile | sed 's/:.*//' | tr '\n' ' ')" make
+}
+source "$HOME/.local/share/mise/installs/gcloud/latest/completion.zsh.inc"

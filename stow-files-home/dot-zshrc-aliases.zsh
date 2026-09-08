@@ -31,8 +31,13 @@ function sesh-last() {
 ## Git zsh plugin
 function git_current_branch() { git branch --show-current; }
 
-function __git_last_commit() { print -z "git commit -m \"$(git log -1 --pretty=%B)\""; }
+function __git_last_commit() { print -z "git commit -m \"$(git log --no-merges -1 --pretty=%B)\""; }
 alias glc=__git_last_commit
+function __git_last_commits() {
+  local msg=$(git log --no-merges -15 --pretty=format:'%h %s' | fzf --prompt='Commit message> ' | cut -d' ' -f2-)
+  print -z "git commit -m \"$msg\""
+}
+alias glcs=__git_last_commits
 
 function __git_branch_local_switch() {
   _fzf_git_branches | xargs git checkout
@@ -56,6 +61,41 @@ function __git_branch_remote_switch() {
 }
 alias gbr=__git_branch_remote_switch
 ## end: git
+
+## GitHub CLI (gh) aliases
+# Auto-switch gh auth based on git remote owner
+autoload -Uz quotedisplay
+__GH_BIN=$(command -v gh)
+function gh() {
+  # Skip auth check for auth commands to avoid recursion
+  if [[ "$1" != "auth" ]]; then
+    local repo_owner=$(git remote get-url origin 2>/dev/null | sed -E 's#.*github\.com[:/]##;s#\.git$##;s#/.*##')
+    local current_user=$($__GH_BIN api user 2>/dev/null | jq -r '.login')
+    if [[ -n "$repo_owner" && -n "$current_user" && "$repo_owner" != "$current_user" ]]; then
+      $__GH_BIN auth switch --user "$repo_owner" 2>/dev/null
+    fi
+  fi
+  "$__GH_BIN" "$@"
+}
+
+function __gh_pr_create_with_title() {
+  local title=$(git log -1 --pretty=%B)
+  gh pr create --title "$title"
+}
+alias ghct=__gh_pr_create_with_title
+
+function __gh_pr_comment_codex() {
+  gh pr comment -b '/codex-review'
+}
+alias ghcc=__gh_pr_comment_codex
+
+alias ghs='gh pr status'
+alias ghp='gh pr list'
+alias ghm='gh pr list --author "@me"'
+alias gha='gh auth switch'
+alias ghi='gh issue list'
+alias ghw='gh workflow list'
+## end: GitHub CLI
 
 ## Zellij zsh plugin
 if command -v zellij >/dev/null; then
@@ -96,4 +136,70 @@ _cache_completion() {
     "$@" >"$cache_file"
   fi
   eval "$(cat $cache_file)"
+}
+
+# Report how often commands in atuin history could have been replaced by an alias.
+# Checks both full commands and prefixes (e.g. "git status" matches alias gs).
+# Usage: atuin-alias-opportunities [LIMIT] [MIN_EXPANSION_LEN] [MIN_SAVINGS]
+#   LIMIT:            how many history entries to check (default: 5000)
+#   MIN_EXPANSION_LEN: skip aliases whose expansion is shorter than this (default: 2)
+#   MIN_SAVINGS:      skip aliases that save fewer than this many characters;
+#                     set to 0 to include all aliases (default: 1)
+function atuin-alias-opportunities() {
+  emulate -L zsh
+  local limit=${1:-5000}
+  local min_exp_len=${2:-2}
+  local min_savings=${3:-1}
+
+  if ! command -v atuin >/dev/null 2>&1; then
+    print -u2 "atuin not found"
+    return 1
+  fi
+
+  # Collect current shell aliases: name -> expansion
+  local -A alias_map
+  local raw name exp
+  for raw in ${(f)"$(alias)"}; do
+    [[ "$raw" == *=* ]] || continue
+    name=${raw%%=*}
+    exp=${raw#*=}
+    exp=${(Q)exp}
+    [[ ${#exp} -ge $min_exp_len ]] || continue
+    (( min_savings > 0 )) && (( ${#exp} - ${#name} < min_savings )) && continue
+    alias_map[$name]=$exp
+  done
+
+  if (( ${#alias_map} == 0 )); then
+    print -u2 "no aliases found"
+    return 1
+  fi
+
+  # Fetch recent atuin history
+  local -a history_cmds
+  history_cmds=(${(f)"$(atuin search --format '{command}' --limit $limit '')"})
+
+  # Count opportunities per alias
+  local -A counts
+  local cmd
+  for name exp in ${(kv)alias_map}; do
+    counts[$name]=0
+  done
+
+  for cmd in $history_cmds; do
+    [[ -n "$cmd" ]] || continue
+    for name exp in ${(kv)alias_map}; do
+      # Skip commands that already use this alias
+      [[ "$cmd" == "$name" || "$cmd" == "$name "* ]] && continue
+      # Count if the command equals or starts with the alias expansion
+      if [[ "$cmd" == "$exp" || "$cmd" == "$exp "* ]]; then
+        (( counts[$name]++ ))
+      fi
+    done
+  done
+
+  # Print sorted results (aliases with at least one opportunity)
+  for name in ${(k)counts}; do
+    (( counts[$name] > 0 )) || continue
+    printf "%5d  %s='%s'\n" $counts[$name] "$name" "${alias_map[$name]}"
+  done | sort -k1,1rn -k2,2
 }

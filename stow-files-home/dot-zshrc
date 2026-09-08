@@ -359,3 +359,6 @@ fi
 
 # Added by git-ai installer on Mon Jun 15 12:20:32 PM -03 2026
 export PATH="/home/gmatheu/.git-ai/bin:$PATH"
+
+# tmux-spotlight standalone launch
+alias tsp='/home/gmatheu/.tmux/plugins/tmux-spotlight/scripts/switcher.sh'
