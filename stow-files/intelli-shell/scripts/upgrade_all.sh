@@ -9,6 +9,7 @@ declare -A UPGRADERS=(
 	["snap"]="sudo snap refresh"
 	["mise"]="mise upgrade"
 	["bun"]="bun update -g"
+	["nix-env"]="nix-env -u"
 )
 
 # Prepare items for fzf
