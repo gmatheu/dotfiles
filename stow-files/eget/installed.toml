@@ -102,6 +102,17 @@
       system = "linux/amd64"
       tag = "0.15.9"
       upgrade_only = true
+  [installed."alvinunreal/tmuxai"]
+    repo = "alvinunreal/tmuxai"
+    target = "alvinunreal/tmuxai"
+    installed_at = 2026-09-15T11:16:30.530213309-03:00
+    url = "https://github.com/alvinunreal/tmuxai/releases/download/v2.3.2/tmuxai_Linux_amd64.tar.gz"
+    asset = "tmuxai_Linux_amd64.tar.gz"
+    tool = "tmuxai"
+    extracted_files = ["/home/gmatheu/.local/eget/bin/tmuxai"]
+    [installed."alvinunreal/tmuxai".options]
+      system = "linux/amd64"
+      upgrade_only = true
   [installed."anomalyco/opencode"]
     repo = "anomalyco/opencode"
     target = "anomalyco/opencode"
