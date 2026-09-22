@@ -13,6 +13,9 @@ function _load_profile_secrets() {
   export MIMO_API_KEY_MINUET
   MIMO_API_KEY_MINUET=$(pass show personal/xiaomimimo/framework_minuet_api-key)
 
+  export XIAOMIMIMO_API_KEY
+  XIAOMIMIMO_API_KEY=$(pass show pass show personal/xiaomimimo/framework_api-key)
+
   export SOFA_API_KEY
   SOFA_API_KEY=$(pass show personal/sofa/default_api-key)
 }

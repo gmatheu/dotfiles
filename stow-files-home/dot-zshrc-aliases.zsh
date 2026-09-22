@@ -60,6 +60,8 @@ function __git_branch_remote_switch() {
   git branch --remotes --list --sort=-creatordate | cut -d '/' -f 2- | grep -v 'HEAD' | grep -v 'main' | fzf --bind='enter:become(git checkout {})'
 }
 alias gbr=__git_branch_remote_switch
+
+__git_set_upstream() { git branch --set-upstream-to=origin/$(git branch --show-current) $(git branch --show-current) }
 ## end: git
 
 ## GitHub CLI (gh) aliases
