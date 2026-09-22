@@ -5,134 +5,48 @@
     "$schema": "https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/dev/assets/omo.schema.json",
     "agents": {
       "sisyphus": {
+        "prompt_append": "Summary after work should be concise. Let's split the summary in 2 parts, first a concise summary of changes applied and then a code review focused itemized summary (hunk by hunk and order following the runtime flow)",
         "model": "xiaomi-token-plan-sgp/mimo-v2.5",
-        "variant": "max",
-        "fallback_models": [
-          {
-            "model": "opencode-go/kimi-k2.7"
-          },
-          {
-            "model": "opencode-go/kimi-k2.6"
-          },
-          {
-            "model": "opencode-go/glm-5.2"
-          }
-        ],
-        "prompt_append": "Summary after work should be concise. Let's split the summary in 2 parts, first a concise summary of changes applied and then a code review focused itemized summary (hunk by hunk and order following the runtime flow)"
+        "reasoning": "max"
       },
       "hephaestus": {
         "model": "opencode-go/kimi-k2.7",
-        "variant": "high"
+        "reasoning": "high"
       },
       "oracle": {
         "model": "opencode-go/glm-5.2",
-        "variant": "high",
-        "fallback_models": [
-          {
-            "model": "opencode-go/kimi-k2.7"
-          },
-          {
-            "model": "opencode-go/kimi-k2.6"
-          }
-        ]
+        "reasoning": "high"
       },
       "librarian": {
-        "model": "opencode-go/glm-5.2",
-        "fallback_models": [
-          {
-            "model": "opencode-go/minimax-m3"
-          },
-          {
-            "model": "opencode-go/minimax-m2.7"
-          }
-        ]
+        "model": "opencode-go/glm-5.2"
       },
       "explore": {
-        "model": "opencode-go/minimax-m2.7",
-        "fallback_models": [
-          {
-            "model": "opencode-go/minimax-m3"
-          },
-          {
-            "model": "opencode-go/glm-5.2"
-          }
-        ]
+        "model": "opencode-go/minimax-m2.7"
       },
       "multimodal-looker": {
-        "model": "opencode-go/kimi-k2.6",
-        "fallback_models": [
-          {
-            "model": "opencode-go/glm-5.2"
-          }
-        ]
+        "model": "opencode-go/kimi-k2.6"
       },
       "prometheus": {
         "model": "opencode-go/kimi-k2.7",
-        "variant": "max",
-        "fallback_models": [
-          {
-            "model": "opencode-go/glm-5.2"
-          },
-          {
-            "model": "opencode-go/kimi-k2.6"
-          }
-        ]
+        "reasoning": "max"
       },
       "metis": {
         "model": "opencode-go/kimi-k2.7",
-        "variant": "high",
-        "fallback_models": [
-          {
-            "model": "opencode-go/glm-5.2"
-          },
-          {
-            "model": "opencode-go/kimi-k2.6"
-          }
-        ]
+        "reasoning": "high"
       },
       "momus": {
         "model": "opencode-go/glm-5.2",
-        "variant": "high",
-        "fallback_models": [
-          {
-            "model": "opencode-go/kimi-k2.7"
-          },
-          {
-            "model": "opencode-go/kimi-k2.6"
-          }
-        ]
+        "reasoning": "high"
       },
       "atlas": {
-        "model": "opencode-go/glm-5.2",
-        "fallback_models": [
-          {
-            "model": "opencode-go/kimi-k2.6"
-          },
-          {
-            "model": "opencode-go/minimax-m3"
-          },
-          {
-            "model": "opencode-go/minimax-m2.7"
-          }
-        ]
+        "model": "opencode-go/glm-5.2"
       },
       "sisyphus-junior": {
-        "model": "opencode-go/kimi-k2.6",
-        "fallback_models": [
-          {
-            "model": "opencode-go/minimax-m2.7"
-          },
-          {
-            "model": "opencode-go/minimax-m3"
-          },
-          {
-            "model": "opencode-go/glm-5.2"
-          }
-        ]
+        "model": "opencode-go/kimi-k2.6"
       },
       "frontend-ui-ux-engineer": {
         "model": "opencode-go/kimi-k2.7",
-        "variant": "high"
+        "reasoning": "high"
       },
       "document-writer": {
         "model": "opencode-go/glm-5.2"
@@ -140,9 +54,11 @@
     },
     "categories": {
       "visual-engineering": {
-        "model": "opencode-go/kimi-k2.7",
-        "variant": "high",
-        "fallback_models": [
+        "models": [
+          {
+            "model": "opencode-go/kimi-k2.7",
+            "reasoning": "high"
+          },
           {
             "model": "opencode-go/glm-5.2"
           },
@@ -152,9 +68,11 @@
         ]
       },
       "ultrabrain": {
-        "model": "opencode-go/glm-5.2",
-        "variant": "high",
-        "fallback_models": [
+        "models": [
+          {
+            "model": "opencode-go/glm-5.2",
+            "reasoning": "high"
+          },
           {
             "model": "opencode-go/kimi-k2.7"
           },
@@ -164,9 +82,11 @@
         ]
       },
       "deep": {
-        "model": "opencode-go/glm-5.2",
-        "variant": "high",
-        "fallback_models": [
+        "models": [
+          {
+            "model": "opencode-go/glm-5.2",
+            "reasoning": "high"
+          },
           {
             "model": "opencode-go/kimi-k2.7"
           },
@@ -176,9 +96,11 @@
         ]
       },
       "artistry": {
-        "model": "opencode-go/kimi-k2.7",
-        "variant": "high",
-        "fallback_models": [
+        "models": [
+          {
+            "model": "opencode-go/kimi-k2.7",
+            "reasoning": "high"
+          },
           {
             "model": "opencode-go/glm-5.2"
           },
@@ -188,8 +110,8 @@
         ]
       },
       "quick": {
-        "model": "opencode-go/minimax-m2.7",
-        "fallback_models": [
+        "models": [
+          "opencode-go/minimax-m2.7",
           {
             "model": "opencode-go/minimax-m3"
           },
@@ -199,8 +121,8 @@
         ]
       },
       "unspecified-low": {
-        "model": "opencode-go/kimi-k2.6",
-        "fallback_models": [
+        "models": [
+          "opencode-go/kimi-k2.6",
           {
             "model": "opencode-go/minimax-m2.7"
           },
@@ -213,9 +135,11 @@
         ]
       },
       "unspecified-high": {
-        "model": "opencode-go/kimi-k2.7",
-        "variant": "high",
-        "fallback_models": [
+        "models": [
+          {
+            "model": "opencode-go/kimi-k2.7",
+            "reasoning": "high"
+          },
           {
             "model": "opencode-go/glm-5.2"
           },
@@ -225,8 +149,8 @@
         ]
       },
       "writing": {
-        "model": "opencode-go/glm-5.2",
-        "fallback_models": [
+        "models": [
+          "opencode-go/glm-5.2",
           {
             "model": "opencode-go/kimi-k2.6"
           },
@@ -242,5 +166,8 @@
     "sisyphus_agent": {
       "default_builder_enabled": true
     }
-  }
+  },
+  "_migrations": [
+    "2026-08-reasoning-unification"
+  ]
 }

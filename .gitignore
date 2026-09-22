@@ -16,3 +16,6 @@ rofi
 /stow-files/tmux-palette/palettes/password-store.json
 .sofa/
 /.playwright-mcp
+/.omo/run-continuation
+/stow-files-home/.omo/codegraph
+/stow-files-home/.omo/lsp-daemon
