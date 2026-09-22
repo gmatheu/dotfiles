@@ -109,4 +109,10 @@ ln-remote-chunk:
 	bash ln-remote-chunk
 #ln-remote-chunk:end
 
+
+polybar-test-top:
+	polybar -c stow-files/polybar/config.ini top
+polybar-actual-top:
+	polybar top
+
 .PHONY: build run share build.sh lint starship.toml atuin.toml
