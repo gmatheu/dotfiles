@@ -15,15 +15,15 @@
   [installed."MordechaiHadad/bob"]
     repo = "MordechaiHadad/bob"
     target = "MordechaiHadad/bob"
-    installed_at = 2026-09-04T11:15:23.781136539-03:00
-    url = "https://github.com/MordechaiHadad/bob/releases/download/v4.1.7/bob-linux-x86_64.zip"
+    installed_at = 2026-10-16T08:29:43.953861617-03:00
+    url = "https://github.com/MordechaiHadad/bob/releases/download/v4.2.0/bob-linux-x86_64.zip"
     asset = "bob-linux-x86_64.zip"
     tool = "bob"
     extracted_files = ["/home/gmatheu/.local/eget/bin/bob"]
-    tag = "v4.1.7"
+    tag = "v4.2.0"
     [installed."MordechaiHadad/bob".options]
       asset = ["bob-linux-x86_64.zip"]
-      tag = "v4.1.7"
+      tag = "v4.2.0"
       upgrade_only = true
   [installed."NeuralNomadsAI/CodeNomad"]
     repo = "NeuralNomadsAI/CodeNomad"
@@ -79,15 +79,15 @@
   [installed."agavra/tuicr"]
     repo = "agavra/tuicr"
     target = "agavra/tuicr"
-    installed_at = 2026-09-04T11:21:50.243469566-03:00
-    url = "https://github.com/agavra/tuicr/releases/download/v0.25.0/tuicr-0.25.0-x86_64-unknown-linux-gnu.tar.gz"
-    asset = "tuicr-0.25.0-x86_64-unknown-linux-gnu.tar.gz"
+    installed_at = 2026-09-23T10:39:33.719893169-03:00
+    url = "https://github.com/agavra/tuicr/releases/download/v0.26.0/tuicr-0.26.0-x86_64-unknown-linux-gnu.tar.gz"
+    asset = "tuicr-0.26.0-x86_64-unknown-linux-gnu.tar.gz"
     tool = "tuicr"
     extracted_files = ["/home/gmatheu/.local/eget/bin/tuicr"]
-    tag = "v0.25.0"
+    tag = "v0.26.0"
     [installed."agavra/tuicr".options]
       system = "linux/amd64"
-      tag = "v0.25.0"
+      tag = "v0.26.0"
       upgrade_only = true
   [installed."alexpasmantier/television"]
     repo = "alexpasmantier/television"
@@ -116,41 +116,41 @@
   [installed."anomalyco/opencode"]
     repo = "anomalyco/opencode"
     target = "anomalyco/opencode"
-    installed_at = 2026-09-04T11:15:48.504375246-03:00
-    url = "https://github.com/anomalyco/opencode/releases/download/v1.18.27/opencode-linux-x64.tar.gz"
+    installed_at = 2026-09-22T10:23:19.90050968-03:00
+    url = "https://github.com/anomalyco/opencode/releases/download/v1.18.32/opencode-linux-x64.tar.gz"
     asset = "opencode-linux-x64.tar.gz"
     tool = "opencode"
     extracted_files = ["/home/gmatheu/.local/eget/bin/opencode"]
-    tag = "v1.18.27"
+    tag = "v1.18.32"
     [installed."anomalyco/opencode".options]
       system = "linux/amd64"
-      tag = "v1.18.27"
+      tag = "v1.18.32"
       upgrade_only = true
   [installed."ast-grep/ast-grep"]
     repo = "ast-grep/ast-grep"
     target = "ast-grep/ast-grep"
-    installed_at = 2026-09-04T11:18:55.732248056-03:00
-    url = "https://github.com/ast-grep/ast-grep/releases/download/0.45.3/app-x86_64-unknown-linux-gnu.zip"
+    installed_at = 2026-10-16T08:29:23.997052322-03:00
+    url = "https://github.com/ast-grep/ast-grep/releases/download/0.51.0/app-x86_64-unknown-linux-gnu.zip"
     asset = "app-x86_64-unknown-linux-gnu.zip"
     tool = "ast-grep"
     extracted_files = ["/home/gmatheu/.local/eget/bin/ast-grep"]
-    tag = "0.45.3"
+    tag = "0.51.0"
     [installed."ast-grep/ast-grep".options]
       system = "linux/amd64"
-      tag = "0.45.3"
+      tag = "0.51.0"
       upgrade_only = true
   [installed."casey/just"]
     repo = "casey/just"
     target = "casey/just"
-    installed_at = 2026-09-04T11:16:27.138750559-03:00
-    url = "https://github.com/casey/just/releases/download/1.58.0/just-1.58.0-x86_64-unknown-linux-musl.tar.gz"
-    asset = "just-1.58.0-x86_64-unknown-linux-musl.tar.gz"
+    installed_at = 2026-10-16T08:29:31.061456241-03:00
+    url = "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-x86_64-unknown-linux-musl.tar.gz"
+    asset = "just-1.59.0-x86_64-unknown-linux-musl.tar.gz"
     tool = "just"
     extracted_files = ["/home/gmatheu/.local/eget/bin/just"]
-    tag = "1.58.0"
+    tag = "1.59.0"
     [installed."casey/just".options]
       system = "linux/amd64"
-      tag = "1.58.0"
+      tag = "1.59.0"
       upgrade_only = true
   [installed."charmbracelet/crush"]
     repo = "charmbracelet/crush"
@@ -195,7 +195,7 @@
   [installed."derailed/k9s"]
     repo = "derailed/k9s"
     target = "derailed/k9s"
-    installed_at = 2026-09-04T11:15:50.617413458-03:00
+    installed_at = 2026-09-28T08:39:54.28154556-03:00
     url = "https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Linux_amd64.tar.gz"
     asset = "k9s_Linux_amd64.tar.gz"
     tool = "k9s"
@@ -208,14 +208,15 @@
   [installed."dlvhdr/gh-dash"]
     repo = "dlvhdr/gh-dash"
     target = "dlvhdr/gh-dash"
-    installed_at = 2026-09-04T11:21:26.929135846-03:00
-    url = "https://github.com/dlvhdr/gh-dash/releases/download/v4.25.2/gh-dash_v4.25.2_linux-amd64"
-    asset = "gh-dash_v4.25.2_linux-amd64"
+    installed_at = 2026-10-16T12:32:43.35614091-03:00
+    url = "https://github.com/dlvhdr/gh-dash/releases/download/v4.26.2/gh-dash_v4.26.2_linux-amd64"
+    asset = "gh-dash_v4.26.2_linux-amd64"
     tool = "gh-dash"
     extracted_files = ["/home/gmatheu/.local/eget/bin/gh-dash"]
-    tag = "v4.25.2"
+    tag = "v4.26.2"
     [installed."dlvhdr/gh-dash".options]
       system = "linux/amd64"
+      tag = "v4.26.2"
       upgrade_only = true
   [installed."earendil-works/pi"]
     repo = "earendil-works/pi"
@@ -233,7 +234,7 @@
   [installed."fcoury/tsql"]
     repo = "fcoury/tsql"
     target = "fcoury/tsql"
-    installed_at = 2026-09-04T11:16:44.243794653-03:00
+    installed_at = 2026-10-16T08:29:28.643039793-03:00
     url = "https://github.com/fcoury/tsql/releases/download/v0.7.0/tsql-x86_64-unknown-linux-gnu.tar.gz"
     asset = "tsql-x86_64-unknown-linux-gnu.tar.gz"
     tool = "tsql"
@@ -259,34 +260,33 @@
   [installed."getpaseo/paseo"]
     repo = "getpaseo/paseo"
     target = "getpaseo/paseo"
-    installed_at = 2026-09-04T11:16:24.701619086-03:00
-    url = "https://github.com/getpaseo/paseo/releases/download/v0.7.2/Paseo-x86_64.AppImage"
-    asset = "Paseo-x86_64.AppImage"
+    installed_at = 2026-10-16T08:29:33.982287972-03:00
+    url = "https://github.com/getpaseo/paseo/releases/download/v0.11.4/latest-linux.yml"
+    asset = "latest-linux.yml"
     tool = "paseo"
     extracted_files = ["/home/gmatheu/.local/eget/bin/paseo"]
-    tag = "v0.7.2"
+    tag = "v0.11.4"
     [installed."getpaseo/paseo".options]
-      asset = ["AppImage"]
       system = "linux/amd64"
-      tag = "v0.7.2"
+      tag = "v0.11.4"
       upgrade_only = true
   [installed."git-ai-project/git-ai"]
     repo = "git-ai-project/git-ai"
     target = "git-ai-project/git-ai"
-    installed_at = 2026-09-04T11:16:01.084713172-03:00
-    url = "https://github.com/git-ai-project/git-ai/releases/download/v1.7.1/git-ai-linux-x64"
+    installed_at = 2026-10-16T08:29:40.342677131-03:00
+    url = "https://github.com/git-ai-project/git-ai/releases/download/v1.7.5/git-ai-linux-x64"
     asset = "git-ai-linux-x64"
     tool = "git-ai"
     extracted_files = ["/home/gmatheu/.local/eget/bin/git-ai"]
-    tag = "v1.7.1"
+    tag = "v1.7.5"
     [installed."git-ai-project/git-ai".options]
       system = "linux/amd64"
-      tag = "v1.7.1"
+      tag = "v1.7.5"
       upgrade_only = true
   [installed."gmatheu/eget"]
     repo = "gmatheu/eget"
     target = "gmatheu/eget"
-    installed_at = 2026-09-04T11:15:54.189752634-03:00
+    installed_at = 2026-10-16T08:29:44.887125592-03:00
     url = "https://github.com/gmatheu/eget/releases/download/1.4.3/eget_Linux_x86_64.tar.gz"
     asset = "eget_Linux_x86_64.tar.gz"
     tool = "eget"
@@ -350,12 +350,12 @@
   [installed."hackclub/terminal-wakatime"]
     repo = "hackclub/terminal-wakatime"
     target = "hackclub/terminal-wakatime"
-    installed_at = 2026-08-24T09:08:05.760512264-03:00
+    installed_at = 2026-10-16T08:29:24.923540472-03:00
     url = "https://github.com/hackclub/terminal-wakatime/releases/download/v1.1.5/terminal-wakatime-linux-amd64"
     asset = "terminal-wakatime-linux-amd64"
     tool = "terminal-wakatime"
     extracted_files = ["/home/gmatheu/.local/eget/bin/terminal-wakatime"]
-    tag = "v1.1.5"
+    tag = "v1.1.8"
     [installed."hackclub/terminal-wakatime".options]
       system = "linux/amd64"
       upgrade_only = true
@@ -503,7 +503,7 @@
   [installed."lasantosr/intelli-shell"]
     repo = "lasantosr/intelli-shell"
     target = "lasantosr/intelli-shell"
-    installed_at = 2026-09-04T11:16:29.006175415-03:00
+    installed_at = 2026-09-28T08:40:04.064266301-03:00
     url = "https://github.com/lasantosr/intelli-shell/releases/download/v3.4.5/intelli-shell-x86_64-unknown-linux-gnu.tar.gz"
     asset = "intelli-shell-x86_64-unknown-linux-gnu.tar.gz"
     tool = "intelli-shell"
@@ -516,15 +516,15 @@
   [installed."matthart1983/netwatch"]
     repo = "matthart1983/netwatch"
     target = "matthart1983/netwatch"
-    installed_at = 2026-09-02T15:25:58.964502918-03:00
-    url = "https://github.com/matthart1983/netwatch/releases/download/v0.29.2/netwatch-linux-x86_64.tar.gz"
+    installed_at = 2026-09-28T08:39:58.020122661-03:00
+    url = "https://github.com/matthart1983/netwatch/releases/download/v0.32.5/netwatch-linux-x86_64.tar.gz"
     asset = "netwatch-linux-x86_64.tar.gz"
     tool = "netwatch"
     extracted_files = ["/home/gmatheu/.local/eget/bin/netwatch-linux-x86_64"]
-    tag = "v0.29.2"
+    tag = "v0.32.5"
     [installed."matthart1983/netwatch".options]
       system = "linux/amd64"
-      tag = "v0.29.2"
+      tag = "v0.32.5"
       upgrade_only = true
   [installed."max-sixty/worktrunk"]
     repo = "max-sixty/worktrunk"
@@ -620,7 +620,7 @@
   [installed."pythops/bluetui"]
     repo = "pythops/bluetui"
     target = "pythops/bluetui"
-    installed_at = 2026-09-04T11:18:25.165678604-03:00
+    installed_at = 2026-09-28T08:40:03.170879829-03:00
     url = "https://github.com/pythops/bluetui/releases/download/v0.8.1/bluetui-x86_64-linux-musl"
     asset = "bluetui-x86_64-linux-musl"
     tool = "bluetui"
@@ -645,7 +645,7 @@
   [installed."rohansx/vgx"]
     repo = "rohansx/vgx"
     target = "rohansx/vgx"
-    installed_at = 2026-09-04T11:22:03.128672687-03:00
+    installed_at = 2026-09-28T08:39:59.011652072-03:00
     url = "https://github.com/rohansx/vgx/releases/download/v2.0.0/vgx_linux_amd64"
     asset = "vgx_linux_amd64"
     tool = "vgx"
@@ -657,7 +657,7 @@
   [installed."rohansx/workz"]
     repo = "rohansx/workz"
     target = "rohansx/workz"
-    installed_at = 2026-09-04T11:20:59.850997067-03:00
+    installed_at = 2026-09-28T08:39:47.418711008-03:00
     url = "https://github.com/rohansx/workz/releases/download/v0.11.0/workz-v0.11.0-x86_64-unknown-linux-gnu.tar.gz"
     asset = "workz-v0.11.0-x86_64-unknown-linux-gnu.tar.gz"
     tool = "workz"
@@ -682,15 +682,15 @@
   [installed."rtk-ai/rtk"]
     repo = "rtk-ai/rtk"
     target = "rtk-ai/rtk"
-    installed_at = 2026-09-04T11:22:01.40814132-03:00
-    url = "https://github.com/rtk-ai/rtk/releases/download/v0.47.0/rtk-x86_64-unknown-linux-musl.tar.gz"
+    installed_at = 2026-09-28T08:39:50.752434128-03:00
+    url = "https://github.com/rtk-ai/rtk/releases/download/v0.50.0/rtk-x86_64-unknown-linux-musl.tar.gz"
     asset = "rtk-x86_64-unknown-linux-musl.tar.gz"
     tool = "rtk"
     extracted_files = ["/home/gmatheu/.local/eget/bin/rtk"]
-    tag = "v0.47.0"
+    tag = "v0.50.0"
     [installed."rtk-ai/rtk".options]
       system = "linux/amd64"
-      tag = "v0.47.0"
+      tag = "v0.50.0"
       upgrade_only = true
   [installed."sharkdp/bat"]
     repo = "sharkdp/bat"
@@ -745,7 +745,7 @@
   [installed."tree-sitter/tree-sitter"]
     repo = "tree-sitter/tree-sitter"
     target = "tree-sitter/tree-sitter"
-    installed_at = 2026-09-04T11:18:35.704326313-03:00
+    installed_at = 2026-09-28T08:39:51.835369327-03:00
     url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.0/tree-sitter-cli-linux-x64.zip"
     asset = "tree-sitter-cli-linux-x64.zip"
     tool = "tree-sitter"
@@ -784,7 +784,7 @@
   [installed."ynqa/jnv"]
     repo = "ynqa/jnv"
     target = "ynqa/jnv"
-    installed_at = 2026-09-04T11:15:25.902232398-03:00
+    installed_at = 2026-09-28T08:39:53.602012777-03:00
     url = "https://github.com/ynqa/jnv/releases/download/v0.7.1/jnv-x86_64-unknown-linux-gnu.tar.xz"
     asset = "jnv-x86_64-unknown-linux-gnu.tar.xz"
     tool = "jnv"
