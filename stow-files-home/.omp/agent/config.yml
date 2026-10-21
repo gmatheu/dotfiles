@@ -2,18 +2,16 @@ theme:
   dark: titanium
   light: light
 modelRoles:
-  default: xiaomi-token-plan-sgp/mimo-v2.5-pro:medium
-  smol: opencode-go/kimi-k2.6
+  default: xiaomi-token-plan-sgp/mimo-v2.6-flash:medium
+  smol: xiaomi-token-plan-sgp/mimo-v2.6-flash
   commit: opencode-go/glm-5.3-flash
 defaultThinkingLevel: medium
 steeringMode: one-at-a-time
 followUpMode: one-at-a-time
 interruptMode: immediate
 hideThinkingBlock: false
-disabledProviders:
-  []
-disabledExtensions:
-  []
+disabledProviders: []
+disabledExtensions: []
 compaction:
   enabled: true
   reserveTokens: 16384
