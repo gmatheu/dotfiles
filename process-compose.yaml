@@ -1,0 +1,24 @@
+version: "0.5"
+
+processes:
+  i3_bar:
+    command: polybar top
+    restart: always
+  battery_monitor:
+    command: bash ${HOME}/.config/i3/bin/i3-battery-monitor-watcher ${HOME}/.config/i3/bin
+    restart: always
+  playwright_mcp:
+    command: bunx @playwright/mcp@latest --port 8931 --cdp-endpoint http://127.0.0.1:9222
+    # restart: always
+  ai_subs_monitor:
+    command: quickshell -p shell.qml
+    working_dir: ${HOME}/Documents/misc/quickshell/ai-subs-monitor
+    restart: always
+  ai_subs_refresh:
+    command: timeout 2m bash -c 'source ~/.nvm/nvm.sh && npm run fetch'
+    working_dir: ${HOME}/Documents/misc/quickshell/ai-subs-monitor
+    schedule:
+      interval: "60m"
+      run_on_start: true
+      # cron: "*/5 * * * *"
+      # timezone: "UTC"
