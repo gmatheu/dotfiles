@@ -84,7 +84,9 @@ defaults:
 keybindings:
   prs:
     - key: r
-      command: tuicr pr --repo {{.RepoName}} --pr {{.PrNumber}}
+      command: tuicr pr {{.PrNumber}}
+    - key: c-r
+      command: gh pr comment {{.PrNumber}} --repo {{.RepoName}} --body "/codex-review"
 repoPaths: {}
 theme:
   ui:
