@@ -105,4 +105,6 @@ in
   };
 
   # programs.zsh.enable = true;
+  programs.browserpass.enable = true;
+
 }
