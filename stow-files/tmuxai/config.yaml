@@ -1,0 +1,7 @@
+default_model: "fast"
+models:
+  fast:
+    provider: "xiaomimimo"
+    model: "mimo-v2.5"
+    api_key: "${XIAOMIMIMO_API_KEY}"
+    base_url: "https://token-plan-sgp.xiaomimimo.com/v1"
