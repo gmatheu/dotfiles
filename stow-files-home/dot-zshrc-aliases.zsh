@@ -62,7 +62,25 @@ function __git_branch_remote_switch() {
 alias gbr=__git_branch_remote_switch
 
 __git_set_upstream() { git branch --set-upstream-to=origin/$(git branch --show-current) $(git branch --show-current) }
+
+alias gscb='git branch --show-current'
 ## end: git
+
+
+## start:tmux
+__tmux_rename_window_branch(){
+  tmux rename-window $(git branch --show-current | head -c 12)
+}
+__tmux_rename_window_directory(){
+  tmux rename-window $(basename $(pwd))
+}
+
+alias trwb=__tmux_rename_window_branch
+alias trwd=__tmux_rename_window_directory
+alias trw=trwb
+## end: tmux
+
+
 
 ## GitHub CLI (gh) aliases
 # Auto-switch gh auth based on git remote owner
