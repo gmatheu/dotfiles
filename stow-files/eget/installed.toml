@@ -1,809 +1,939 @@
-[installed]
-  [installed."F1bonacc1/process-compose"]
-    repo = "F1bonacc1/process-compose"
-    target = "F1bonacc1/process-compose"
-    installed_at = 2026-09-04T11:21:01.633314-03:00
-    url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.122.0/process-compose_linux_amd64.tar.gz"
-    asset = "process-compose_linux_amd64.tar.gz"
-    tool = "process-compose"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/process-compose"]
-    tag = "v1.122.0"
-    [installed."F1bonacc1/process-compose".options]
-      system = "linux/amd64"
-      tag = "v1.122.0"
-      upgrade_only = true
-  [installed."MordechaiHadad/bob"]
-    repo = "MordechaiHadad/bob"
-    target = "MordechaiHadad/bob"
-    installed_at = 2026-10-16T08:29:43.953861617-03:00
-    url = "https://github.com/MordechaiHadad/bob/releases/download/v4.2.0/bob-linux-x86_64.zip"
-    asset = "bob-linux-x86_64.zip"
-    tool = "bob"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/bob"]
-    tag = "v4.2.0"
-    [installed."MordechaiHadad/bob".options]
-      asset = ["bob-linux-x86_64.zip"]
-      tag = "v4.2.0"
-      upgrade_only = true
-  [installed."NeuralNomadsAI/CodeNomad"]
-    repo = "NeuralNomadsAI/CodeNomad"
-    target = "NeuralNomadsAI/CodeNomad"
-    installed_at = 2026-08-19T08:52:21.722492706-03:00
-    url = "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v0.18.0/CodeNomad-Tauri-linux-x64-0.18.0.AppImage"
-    asset = "CodeNomad-Tauri-linux-x64-0.18.0.AppImage"
-    tool = "CodeNomad"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/CodeNomad"]
-    tag = "v0.18.0"
-    [installed."NeuralNomadsAI/CodeNomad".options]
-      system = "linux/amd64"
-      tag = "v0.18.0"
-      upgrade_only = true
-  [installed."Raymo111/i3lock-color"]
-    repo = "Raymo111/i3lock-color"
-    target = "Raymo111/i3lock-color"
-    installed_at = 2026-09-04T11:18:53.782896327-03:00
-    url = "https://github.com/Raymo111/i3lock-color/releases/download/2.13.c.5/i3lock"
-    asset = "i3lock"
-    tool = "i3lock-color"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/i3lock-color"]
-    tag = "2.13.c.5"
-    [installed."Raymo111/i3lock-color".options]
-      system = "linux/amd64"
-      upgrade_only = true
-  [installed."Wilfred/difftastic"]
-    repo = "Wilfred/difftastic"
-    target = "Wilfred/difftastic"
-    installed_at = 2026-09-04T11:18:30.312875024-03:00
-    url = "https://github.com/Wilfred/difftastic/releases/download/0.70.0/difft-x86_64-unknown-linux-musl.tar.gz"
-    asset = "difft-x86_64-unknown-linux-musl.tar.gz"
-    tool = "difftastic"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/difft"]
-    tag = "0.70.0"
-    [installed."Wilfred/difftastic".options]
-      asset = ["difft-x86_64-unknown-linux-musl"]
-      tag = "0.70.0"
-      upgrade_only = true
-  [installed."achristmascarl/rainfrog"]
-    repo = "achristmascarl/rainfrog"
-    target = "achristmascarl/rainfrog"
-    installed_at = 2026-09-04T11:21:25.184621783-03:00
-    url = "https://github.com/achristmascarl/rainfrog/releases/download/v0.4.5/rainfrog-v0.4.5-x86_64-unknown-linux-gnu.tar.gz"
-    asset = "rainfrog-v0.4.5-x86_64-unknown-linux-gnu.tar.gz"
-    tool = "rainfrog"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/rainfrog"]
-    tag = "v0.4.5"
-    [installed."achristmascarl/rainfrog".options]
-      system = "linux/amd64"
-      tag = "v0.4.5"
-      upgrade_only = true
-  [installed."agavra/tuicr"]
-    repo = "agavra/tuicr"
-    target = "agavra/tuicr"
-    installed_at = 2026-09-23T10:39:33.719893169-03:00
-    url = "https://github.com/agavra/tuicr/releases/download/v0.26.0/tuicr-0.26.0-x86_64-unknown-linux-gnu.tar.gz"
-    asset = "tuicr-0.26.0-x86_64-unknown-linux-gnu.tar.gz"
-    tool = "tuicr"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/tuicr"]
-    tag = "v0.26.0"
-    [installed."agavra/tuicr".options]
-      system = "linux/amd64"
-      tag = "v0.26.0"
-      upgrade_only = true
-  [installed."alexpasmantier/television"]
-    repo = "alexpasmantier/television"
-    target = "alexpasmantier/television"
-    installed_at = 2026-09-04T11:11:03.881179194-03:00
-    url = "https://github.com/alexpasmantier/television/releases/download/0.15.9/tv-0.15.9-x86_64-unknown-linux-gnu.tar.gz"
-    asset = "tv-0.15.9-x86_64-unknown-linux-gnu.tar.gz"
-    tool = "television"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/tv"]
-    tag = "0.15.9"
-    [installed."alexpasmantier/television".options]
-      system = "linux/amd64"
-      tag = "0.15.9"
-      upgrade_only = true
-  [installed."alvinunreal/tmuxai"]
-    repo = "alvinunreal/tmuxai"
-    target = "alvinunreal/tmuxai"
-    installed_at = 2026-09-15T11:16:30.530213309-03:00
-    url = "https://github.com/alvinunreal/tmuxai/releases/download/v2.3.2/tmuxai_Linux_amd64.tar.gz"
-    asset = "tmuxai_Linux_amd64.tar.gz"
-    tool = "tmuxai"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/tmuxai"]
-    [installed."alvinunreal/tmuxai".options]
-      system = "linux/amd64"
-      upgrade_only = true
-  [installed."anomalyco/opencode"]
-    repo = "anomalyco/opencode"
-    target = "anomalyco/opencode"
-    installed_at = 2026-09-22T10:23:19.90050968-03:00
-    url = "https://github.com/anomalyco/opencode/releases/download/v1.18.32/opencode-linux-x64.tar.gz"
-    asset = "opencode-linux-x64.tar.gz"
-    tool = "opencode"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/opencode"]
-    tag = "v1.18.32"
-    [installed."anomalyco/opencode".options]
-      system = "linux/amd64"
-      tag = "v1.18.32"
-      upgrade_only = true
-  [installed."ast-grep/ast-grep"]
-    repo = "ast-grep/ast-grep"
-    target = "ast-grep/ast-grep"
-    installed_at = 2026-10-16T08:29:23.997052322-03:00
-    url = "https://github.com/ast-grep/ast-grep/releases/download/0.51.0/app-x86_64-unknown-linux-gnu.zip"
-    asset = "app-x86_64-unknown-linux-gnu.zip"
-    tool = "ast-grep"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/ast-grep"]
-    tag = "0.51.0"
-    [installed."ast-grep/ast-grep".options]
-      system = "linux/amd64"
-      tag = "0.51.0"
-      upgrade_only = true
-  [installed."casey/just"]
-    repo = "casey/just"
-    target = "casey/just"
-    installed_at = 2026-10-16T08:29:31.061456241-03:00
-    url = "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-x86_64-unknown-linux-musl.tar.gz"
-    asset = "just-1.59.0-x86_64-unknown-linux-musl.tar.gz"
-    tool = "just"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/just"]
-    tag = "1.59.0"
-    [installed."casey/just".options]
-      system = "linux/amd64"
-      tag = "1.59.0"
-      upgrade_only = true
-  [installed."charmbracelet/crush"]
-    repo = "charmbracelet/crush"
-    target = "charmbracelet/crush"
-    installed_at = 2026-09-04T11:15:39.282454006-03:00
-    url = "https://github.com/charmbracelet/crush/releases/download/v0.92.0/crush_0.92.0_Linux_x86_64.tar.gz"
-    asset = "crush_0.92.0_Linux_x86_64.tar.gz"
-    tool = "crush"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/crush"]
-    tag = "v0.92.0"
-    [installed."charmbracelet/crush".options]
-      asset = ["^.sbom.json"]
-      system = "linux/amd64"
-      tag = "v0.92.0"
-      upgrade_only = true
-  [installed."code-yeongyu/go-claude-code-comment-checker"]
-    repo = "code-yeongyu/go-claude-code-comment-checker"
-    target = "code-yeongyu/go-claude-code-comment-checker"
-    installed_at = 2026-09-04T11:26:25.226304337-03:00
-    url = "https://github.com/code-yeongyu/go-claude-code-comment-checker/releases/download/v0.8.0/comment-checker_v0.8.0_linux_amd64.tar.gz"
-    asset = "comment-checker_v0.8.0_linux_amd64.tar.gz"
-    tool = "go-claude-code-comment-checker"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/comment-checker"]
-    tag = "v0.8.0"
-    [installed."code-yeongyu/go-claude-code-comment-checker".options]
-      system = "linux/amd64"
-      tag = "v0.8.0"
-      upgrade_only = true
-  [installed."dandavison/delta"]
-    repo = "dandavison/delta"
-    target = "dandavison/delta"
-    installed_at = 2026-08-24T09:07:46.964505086-03:00
-    url = "https://github.com/dandavison/delta/releases/download/0.19.2/delta-0.19.2-x86_64-unknown-linux-gnu.tar.gz"
-    asset = "delta-0.19.2-x86_64-unknown-linux-gnu.tar.gz"
-    tool = "delta"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/delta"]
-    tag = "0.19.2"
-    [installed."dandavison/delta".options]
-      system = "linux/amd64"
-      tag = "0.19.2"
-      upgrade_only = true
-  [installed."derailed/k9s"]
-    repo = "derailed/k9s"
-    target = "derailed/k9s"
-    installed_at = 2026-09-28T08:39:54.28154556-03:00
-    url = "https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Linux_amd64.tar.gz"
-    asset = "k9s_Linux_amd64.tar.gz"
-    tool = "k9s"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/k9s"]
-    tag = "v0.51.0"
-    [installed."derailed/k9s".options]
-      system = "linux/amd64"
-      tag = "v0.51.0"
-      upgrade_only = true
-  [installed."dlvhdr/gh-dash"]
-    repo = "dlvhdr/gh-dash"
-    target = "dlvhdr/gh-dash"
-    installed_at = 2026-10-16T12:32:43.35614091-03:00
-    url = "https://github.com/dlvhdr/gh-dash/releases/download/v4.26.2/gh-dash_v4.26.2_linux-amd64"
-    asset = "gh-dash_v4.26.2_linux-amd64"
-    tool = "gh-dash"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/gh-dash"]
-    tag = "v4.26.2"
-    [installed."dlvhdr/gh-dash".options]
-      system = "linux/amd64"
-      tag = "v4.26.2"
-      upgrade_only = true
-  [installed."earendil-works/pi"]
-    repo = "earendil-works/pi"
-    target = "earendil-works/pi"
-    installed_at = 2026-09-04T11:10:59.609000385-03:00
-    url = "https://github.com/earendil-works/pi/releases/download/v0.85.0/pi-linux-x64.tar.gz"
-    asset = "pi-linux-x64.tar.gz"
-    tool = "pi"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/pi"]
-    tag = "v0.85.0"
-    [installed."earendil-works/pi".options]
-      system = "linux/amd64"
-      tag = "v0.85.0"
-      upgrade_only = true
-  [installed."fcoury/tsql"]
-    repo = "fcoury/tsql"
-    target = "fcoury/tsql"
-    installed_at = 2026-10-16T08:29:28.643039793-03:00
-    url = "https://github.com/fcoury/tsql/releases/download/v0.7.0/tsql-x86_64-unknown-linux-gnu.tar.gz"
-    asset = "tsql-x86_64-unknown-linux-gnu.tar.gz"
-    tool = "tsql"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/tsql"]
-    tag = "v0.7.0"
-    [installed."fcoury/tsql".options]
-      system = "linux/amd64"
-      tag = "v0.7.0"
-      upgrade_only = true
-  [installed."gastownhall/beads"]
-    repo = "gastownhall/beads"
-    target = "gastownhall/beads"
-    installed_at = 2026-09-04T11:20:04.092228561-03:00
-    url = "https://github.com/gastownhall/beads/releases/download/v1.2.2/beads_1.2.2_linux_amd64.tar.gz"
-    asset = "beads_1.2.2_linux_amd64.tar.gz"
-    tool = "beads"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/bd"]
-    tag = "v1.2.2"
-    [installed."gastownhall/beads".options]
-      system = "linux/amd64"
-      tag = "v1.2.2"
-      upgrade_only = true
-  [installed."getpaseo/paseo"]
-    repo = "getpaseo/paseo"
-    target = "getpaseo/paseo"
-    installed_at = 2026-10-16T08:29:33.982287972-03:00
-    url = "https://github.com/getpaseo/paseo/releases/download/v0.11.4/latest-linux.yml"
-    asset = "latest-linux.yml"
-    tool = "paseo"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/paseo"]
-    tag = "v0.11.4"
-    [installed."getpaseo/paseo".options]
-      system = "linux/amd64"
-      tag = "v0.11.4"
-      upgrade_only = true
-  [installed."git-ai-project/git-ai"]
-    repo = "git-ai-project/git-ai"
-    target = "git-ai-project/git-ai"
-    installed_at = 2026-10-16T08:29:40.342677131-03:00
-    url = "https://github.com/git-ai-project/git-ai/releases/download/v1.7.5/git-ai-linux-x64"
-    asset = "git-ai-linux-x64"
-    tool = "git-ai"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/git-ai"]
-    tag = "v1.7.5"
-    [installed."git-ai-project/git-ai".options]
-      system = "linux/amd64"
-      tag = "v1.7.5"
-      upgrade_only = true
-  [installed."gmatheu/eget"]
-    repo = "gmatheu/eget"
-    target = "gmatheu/eget"
-    installed_at = 2026-10-16T08:29:44.887125592-03:00
-    url = "https://github.com/gmatheu/eget/releases/download/1.4.3/eget_Linux_x86_64.tar.gz"
-    asset = "eget_Linux_x86_64.tar.gz"
-    tool = "eget"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/eget"]
-    tag = "1.4.3"
-    [installed."gmatheu/eget".options]
-      system = "linux/amd64"
-      tag = "1.4.3"
-      upgrade_only = true
-  [installed."gmatheu/tuicr"]
-    repo = "gmatheu/tuicr"
-    target = "gmatheu/tuicr"
-    installed_at = 2026-09-04T11:21:05.381021013-03:00
-    url = "https://github.com/gmatheu/tuicr/releases/download/v0.10.0/tuicr-0.10.0-x86_64-unknown-linux-gnu.tar.gz"
-    asset = "tuicr-0.10.0-x86_64-unknown-linux-gnu.tar.gz"
-    tool = "tuicr"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/tuicr"]
-    tag = "v0.10.0"
-    [installed."gmatheu/tuicr".options]
-      system = "linux/amd64"
-      upgrade_only = true
-  [installed."golangci/golangci-lint"]
-    repo = "golangci/golangci-lint"
-    target = "golangci/golangci-lint"
-    installed_at = 2026-09-04T11:18:52.02956639-03:00
-    url = "https://github.com/golangci/golangci-lint/releases/download/v2.13.2/golangci-lint-2.13.2-linux-amd64.tar.gz"
-    asset = "golangci-lint-2.13.2-linux-amd64.tar.gz"
-    tool = "golangci-lint"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/golangci-lint"]
-    tag = "v2.13.2"
-    [installed."golangci/golangci-lint".options]
-      system = "linux/amd64"
-      tag = "v2.13.2"
-      upgrade_only = true
-  [installed."goreleaser/goreleaser"]
-    repo = "goreleaser/goreleaser"
-    target = "goreleaser/goreleaser"
-    installed_at = 2026-09-04T11:16:34.874979837-03:00
-    url = "https://github.com/goreleaser/goreleaser/releases/download/v2.18.0/goreleaser_Linux_x86_64.tar.gz"
-    asset = "goreleaser_Linux_x86_64.tar.gz"
-    tool = "goreleaser"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/goreleaser"]
-    tag = "v2.18.0"
-    [installed."goreleaser/goreleaser".options]
-      system = "linux/amd64"
-      tag = "v2.18.0"
-      upgrade_only = true
-  [installed."graykode/abtop"]
-    repo = "graykode/abtop"
-    target = "graykode/abtop"
-    installed_at = 2026-09-04T11:15:52.545335181-03:00
-    url = "https://github.com/graykode/abtop/releases/download/v0.5.3/abtop-x86_64-unknown-linux-gnu.tar.xz"
-    asset = "abtop-x86_64-unknown-linux-gnu.tar.xz"
-    tool = "abtop"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/abtop"]
-    tag = "v0.5.3"
-    [installed."graykode/abtop".options]
-      system = "linux/amd64"
-      tag = "v0.5.3"
-      upgrade_only = true
-  [installed."hackclub/terminal-wakatime"]
-    repo = "hackclub/terminal-wakatime"
-    target = "hackclub/terminal-wakatime"
-    installed_at = 2026-10-16T08:29:24.923540472-03:00
-    url = "https://github.com/hackclub/terminal-wakatime/releases/download/v1.1.5/terminal-wakatime-linux-amd64"
-    asset = "terminal-wakatime-linux-amd64"
-    tool = "terminal-wakatime"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/terminal-wakatime"]
-    tag = "v1.1.8"
-    [installed."hackclub/terminal-wakatime".options]
-      system = "linux/amd64"
-      upgrade_only = true
-  [installed."herdrdev/herdr"]
-    repo = "herdrdev/herdr"
-    target = "herdrdev/herdr"
-    installed_at = 2026-09-04T11:16:09.883945357-03:00
-    url = "https://github.com/herdrdev/herdr/releases/download/v0.8.2/herdr-linux-x86_64"
-    asset = "herdr-linux-x86_64"
-    tool = "herdr"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/herdr"]
-    tag = "v0.8.2"
-    [installed."herdrdev/herdr".options]
-      system = "linux/amd64"
-      tag = "v0.8.2"
-      upgrade_only = true
-  [installed."hotovo/aider-desk"]
-    repo = "hotovo/aider-desk"
-    target = "hotovo/aider-desk"
-    installed_at = 2026-09-04T11:25:28.779270888-03:00
-    url = "https://github.com/hotovo/aider-desk/releases/download/v0.81.0/aider-desk-0.81.0.AppImage"
-    asset = "aider-desk-0.81.0.AppImage"
-    tool = "aider-desk"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/aider-desk"]
-    tag = "v0.81.0"
-    [installed."hotovo/aider-desk".options]
-      asset = ["AppImage"]
-      system = "linux/amd64"
-      tag = "v0.81.0"
-      upgrade_only = true
-  [installed."https://releases.gitbutler.com/releases/release/0.22.0-3180/linux/x86_64/but"]
-    repo = "https://releases.gitbutler.com/releases/release/0.22.0-3180/linux/x86_64/but"
-    target = "https://releases.gitbutler.com/releases/release/0.22.0-3180/linux/x86_64/but"
-    installed_at = 2026-07-31T09:04:16.884878422-03:00
-    url = "https://releases.gitbutler.com/releases/release/0.22.0-3180/linux/x86_64/but"
-    asset = "but"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/but"]
-    [installed."https://releases.gitbutler.com/releases/release/0.22.0-3180/linux/x86_64/but".options]
-      system = "all"
-      upgrade_only = true
-  [installed."j178/prek"]
-    repo = "j178/prek"
-    target = "j178/prek"
-    installed_at = 2026-09-04T11:16:40.510492138-03:00
-    url = "https://github.com/j178/prek/releases/download/v0.5.2/prek-x86_64-unknown-linux-gnu.tar.gz"
-    asset = "prek-x86_64-unknown-linux-gnu.tar.gz"
-    tool = "prek"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/prek"]
-    tag = "v0.5.2"
-    [installed."j178/prek".options]
-      system = "linux/amd64"
-      tag = "v0.5.2"
-      upgrade_only = true
-  [installed."jdx/mise"]
-    repo = "jdx/mise"
-    target = "jdx/mise"
-    installed_at = 2026-09-04T11:22:16.504488979-03:00
-    url = "https://github.com/jdx/mise/releases/download/v2026.9.1/mise-v2026.9.1-linux-x64.tar.gz"
-    asset = "mise-v2026.9.1-linux-x64.tar.gz"
-    tool = "mise"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/mise"]
-    tag = "v2026.9.1"
-    [installed."jdx/mise".options]
-      system = "linux/amd64"
-      tag = "v2026.9.1"
-      upgrade_only = true
-  [installed."jesseduffield/lazydocker"]
-    repo = "jesseduffield/lazydocker"
-    target = "jesseduffield/lazydocker"
-    installed_at = 2026-09-04T11:20:06.543520959-03:00
-    url = "https://github.com/jesseduffield/lazydocker/releases/download/v0.25.2/lazydocker_0.25.2_Linux_x86_64.tar.gz"
-    asset = "lazydocker_0.25.2_Linux_x86_64.tar.gz"
-    tool = "lazydocker"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/lazydocker"]
-    tag = "v0.25.2"
-    [installed."jesseduffield/lazydocker".options]
-      system = "linux/amd64"
-      upgrade_only = true
-  [installed."jesseduffield/lazygit"]
-    repo = "jesseduffield/lazygit"
-    target = "jesseduffield/lazygit"
-    installed_at = 2026-09-04T11:16:42.411521059-03:00
-    url = "https://github.com/jesseduffield/lazygit/releases/download/v0.64.1/lazygit_0.64.1_linux_x86_64.tar.gz"
-    asset = "lazygit_0.64.1_linux_x86_64.tar.gz"
-    tool = "lazygit"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/lazygit"]
-    tag = "v0.64.1"
-    [installed."jesseduffield/lazygit".options]
-      system = "linux/amd64"
-      tag = "v0.64.1"
-      upgrade_only = true
-  [installed."jgm/pandoc"]
-    repo = "jgm/pandoc"
-    target = "jgm/pandoc"
-    installed_at = 2026-09-04T11:21:57.540501577-03:00
-    url = "https://github.com/jgm/pandoc/releases/download/3.11/pandoc-3.11-linux-amd64.tar.gz"
-    asset = "pandoc-3.11-linux-amd64.tar.gz"
-    tool = "pandoc"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/pandoc"]
-    tag = "3.11"
-    [installed."jgm/pandoc".options]
-      system = "linux/amd64"
-      tag = "3.11"
-      upgrade_only = true
-  [installed."jj-vcs/jj"]
-    repo = "jj-vcs/jj"
-    target = "jj-vcs/jj"
-    installed_at = 2026-09-04T11:20:11.202092704-03:00
-    url = "https://github.com/jj-vcs/jj/releases/download/v0.45.1/jj-v0.45.1-x86_64-unknown-linux-musl.tar.gz"
-    asset = "jj-v0.45.1-x86_64-unknown-linux-musl.tar.gz"
-    tool = "jj"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/jj"]
-    tag = "v0.45.1"
-    [installed."jj-vcs/jj".options]
-      system = "linux/amd64"
-      tag = "v0.45.1"
-      upgrade_only = true
-  [installed."joshmedeski/sesh"]
-    repo = "joshmedeski/sesh"
-    target = "joshmedeski/sesh"
-    installed_at = 2026-09-04T11:18:37.570728099-03:00
-    url = "https://github.com/joshmedeski/sesh/releases/download/v2.29.0/sesh_Linux_x86_64.tar.gz"
-    asset = "sesh_Linux_x86_64.tar.gz"
-    tool = "sesh"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/sesh"]
-    tag = "v2.29.0"
-    [installed."joshmedeski/sesh".options]
-      system = "linux/amd64"
-      tag = "v2.29.0"
-      upgrade_only = true
-  [installed."jtroo/kanata"]
-    repo = "jtroo/kanata"
-    target = "jtroo/kanata"
-    installed_at = 2026-09-04T11:15:32.822005154-03:00
-    url = "https://github.com/jtroo/kanata/releases/download/v1.12.0/linux-binaries-x64.zip"
-    asset = "linux-binaries-x64.zip"
-    tool = "kanata"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/kanata_linux_cmd_allowed_x64"]
-    tag = "v1.12.0"
-    [installed."jtroo/kanata".options]
-      asset = ["linux-binaries-x64.zip"]
-      extract_file = "kanata_linux_cmd_allowed_x64"
-      tag = "v1.12.0"
-      upgrade_only = true
-  [installed."lasantosr/intelli-shell"]
-    repo = "lasantosr/intelli-shell"
-    target = "lasantosr/intelli-shell"
-    installed_at = 2026-09-28T08:40:04.064266301-03:00
-    url = "https://github.com/lasantosr/intelli-shell/releases/download/v3.4.5/intelli-shell-x86_64-unknown-linux-gnu.tar.gz"
-    asset = "intelli-shell-x86_64-unknown-linux-gnu.tar.gz"
-    tool = "intelli-shell"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/intelli-shell"]
-    tag = "v3.4.5"
-    [installed."lasantosr/intelli-shell".options]
-      asset = ["x86_64-unknown-linux-gnu"]
-      tag = "v3.4.5"
-      upgrade_only = true
-  [installed."matthart1983/netwatch"]
-    repo = "matthart1983/netwatch"
-    target = "matthart1983/netwatch"
-    installed_at = 2026-09-28T08:39:58.020122661-03:00
-    url = "https://github.com/matthart1983/netwatch/releases/download/v0.32.5/netwatch-linux-x86_64.tar.gz"
-    asset = "netwatch-linux-x86_64.tar.gz"
-    tool = "netwatch"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/netwatch-linux-x86_64"]
-    tag = "v0.32.5"
-    [installed."matthart1983/netwatch".options]
-      system = "linux/amd64"
-      tag = "v0.32.5"
-      upgrade_only = true
-  [installed."max-sixty/worktrunk"]
-    repo = "max-sixty/worktrunk"
-    target = "max-sixty/worktrunk"
-    installed_at = 2026-09-04T11:18:22.879031851-03:00
-    url = "https://github.com/max-sixty/worktrunk/releases/download/v0.76.0/worktrunk-x86_64-unknown-linux-musl.tar.xz"
-    asset = "worktrunk-x86_64-unknown-linux-musl.tar.xz"
-    tool = "worktrunk"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/wt"]
-    tag = "v0.76.0"
-    [installed."max-sixty/worktrunk".options]
-      system = "linux/amd64"
-      tag = "v0.76.0"
-      upgrade_only = true
-  [installed."modem-dev/hunk"]
-    repo = "modem-dev/hunk"
-    target = "modem-dev/hunk"
-    installed_at = 2026-09-04T11:19:14.906845145-03:00
-    url = "https://github.com/modem-dev/hunk/releases/download/v0.21.0/hunkdiff-linux-x64.tar.gz"
-    asset = "hunkdiff-linux-x64.tar.gz"
-    tool = "hunk"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/hunk"]
-    tag = "v0.21.0"
-    [installed."modem-dev/hunk".options]
-      system = "linux/amd64"
-      tag = "v0.21.0"
-      upgrade_only = true
-  [installed."nektos/act"]
-    repo = "nektos/act"
-    target = "nektos/act"
-    installed_at = 2026-09-04T11:11:05.802457126-03:00
-    url = "https://github.com/nektos/act/releases/download/v0.2.89/act_Linux_x86_64.tar.gz"
-    asset = "act_Linux_x86_64.tar.gz"
-    tool = "act"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/act"]
-    tag = "v0.2.89"
-    [installed."nektos/act".options]
-      system = "linux/amd64"
-      tag = "v0.2.89"
-      upgrade_only = true
-  [installed."ollama/ollama"]
-    repo = "ollama/ollama"
-    target = "ollama/ollama"
-    installed_at = 2026-09-04T11:14:03.617215055-03:00
-    url = "https://github.com/ollama/ollama/releases/download/v0.33.3/ollama-linux-amd64.tar.zst"
-    asset = "ollama-linux-amd64.tar.zst"
-    tool = "ollama"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/ollama"]
-    tag = "v0.33.3"
-    [installed."ollama/ollama".options]
-      asset = ["ollama-linux-amd64.tar.zst"]
-      tag = "v0.33.3"
-      upgrade_only = true
-  [installed."open-pencil/open-pencil"]
-    repo = "open-pencil/open-pencil"
-    target = "open-pencil/open-pencil"
-    installed_at = 2026-07-09T09:10:29.078334262-03:00
-    url = "https://github.com/open-pencil/open-pencil/releases/download/v0.13.2/OpenPencil_0.13.2_amd64.AppImage"
-    asset = "OpenPencil_0.13.2_amd64.AppImage"
-    tool = "open-pencil"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/open-pencil"]
-    tag = "v0.13.2"
-    [installed."open-pencil/open-pencil".options]
-      system = "linux/amd64"
-      tag = "v0.13.2"
-      upgrade_only = true
-  [installed."orhun/ratty"]
-    repo = "orhun/ratty"
-    target = "orhun/ratty"
-    installed_at = 2026-09-04T11:21:28.6088011-03:00
-    url = "https://github.com/orhun/ratty/releases/download/v0.5.0/ratty-x86_64-unknown-linux-gnu.tar.xz"
-    asset = "ratty-x86_64-unknown-linux-gnu.tar.xz"
-    tool = "ratty"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/ratty"]
-    tag = "v0.5.0"
-    [installed."orhun/ratty".options]
-      system = "linux/amd64"
-      tag = "v0.5.0"
-      upgrade_only = true
-  [installed."peteonrails/voxtype"]
-    repo = "peteonrails/voxtype"
-    target = "peteonrails/voxtype"
-    installed_at = 2026-09-04T11:20:57.565694958-03:00
-    url = "https://github.com/peteonrails/voxtype/releases/download/v1.0.1/voxtype-1.0.1-linux-x86_64-osd-gtk4"
-    asset = "voxtype-1.0.1-linux-x86_64-osd-gtk4"
-    tool = "voxtype"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/voxtype"]
-    tag = "v1.0.1"
-    [installed."peteonrails/voxtype".options]
-      system = "linux/amd64"
-      tag = "v1.0.1"
-      upgrade_only = true
-  [installed."pythops/bluetui"]
-    repo = "pythops/bluetui"
-    target = "pythops/bluetui"
-    installed_at = 2026-09-28T08:40:03.170879829-03:00
-    url = "https://github.com/pythops/bluetui/releases/download/v0.8.1/bluetui-x86_64-linux-musl"
-    asset = "bluetui-x86_64-linux-musl"
-    tool = "bluetui"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/bluetui"]
-    tag = "v0.8.1"
-    [installed."pythops/bluetui".options]
-      system = "linux/amd64"
-      upgrade_only = true
-  [installed."rclone/rclone"]
-    repo = "rclone/rclone"
-    target = "rclone/rclone"
-    installed_at = 2026-09-04T11:15:21.493592443-03:00
-    url = "https://github.com/rclone/rclone/releases/download/v1.75.0/rclone-v1.75.0-linux-amd64.zip"
-    asset = "rclone-v1.75.0-linux-amd64.zip"
-    tool = "rclone"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/rclone"]
-    tag = "v1.75.0"
-    [installed."rclone/rclone".options]
-      system = "linux/amd64"
-      tag = "v1.75.0"
-      upgrade_only = true
-  [installed."rohansx/vgx"]
-    repo = "rohansx/vgx"
-    target = "rohansx/vgx"
-    installed_at = 2026-09-28T08:39:59.011652072-03:00
-    url = "https://github.com/rohansx/vgx/releases/download/v2.0.0/vgx_linux_amd64"
-    asset = "vgx_linux_amd64"
-    tool = "vgx"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/vgx"]
-    tag = "v2.0.0"
-    [installed."rohansx/vgx".options]
-      system = "linux/amd64"
-      upgrade_only = true
-  [installed."rohansx/workz"]
-    repo = "rohansx/workz"
-    target = "rohansx/workz"
-    installed_at = 2026-09-28T08:39:47.418711008-03:00
-    url = "https://github.com/rohansx/workz/releases/download/v0.11.0/workz-v0.11.0-x86_64-unknown-linux-gnu.tar.gz"
-    asset = "workz-v0.11.0-x86_64-unknown-linux-gnu.tar.gz"
-    tool = "workz"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/workz"]
-    tag = "v0.11.0"
-    [installed."rohansx/workz".options]
-      system = "linux/amd64"
-      tag = "v0.11.0"
-      upgrade_only = true
-  [installed."rossmacarthur/sheldon"]
-    repo = "rossmacarthur/sheldon"
-    target = "rossmacarthur/sheldon"
-    installed_at = 2026-09-04T11:22:04.967694675-03:00
-    url = "https://github.com/rossmacarthur/sheldon/releases/download/0.8.5/sheldon-0.8.5-x86_64-unknown-linux-musl.tar.gz"
-    asset = "sheldon-0.8.5-x86_64-unknown-linux-musl.tar.gz"
-    tool = "sheldon"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/sheldon"]
-    tag = "0.8.5"
-    [installed."rossmacarthur/sheldon".options]
-      system = "linux/amd64"
-      upgrade_only = true
-  [installed."rtk-ai/rtk"]
-    repo = "rtk-ai/rtk"
-    target = "rtk-ai/rtk"
-    installed_at = 2026-09-28T08:39:50.752434128-03:00
-    url = "https://github.com/rtk-ai/rtk/releases/download/v0.50.0/rtk-x86_64-unknown-linux-musl.tar.gz"
-    asset = "rtk-x86_64-unknown-linux-musl.tar.gz"
-    tool = "rtk"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/rtk"]
-    tag = "v0.50.0"
-    [installed."rtk-ai/rtk".options]
-      system = "linux/amd64"
-      tag = "v0.50.0"
-      upgrade_only = true
-  [installed."sharkdp/bat"]
-    repo = "sharkdp/bat"
-    target = "sharkdp/bat"
-    installed_at = 2026-09-02T15:27:55.907716841-03:00
-    url = "https://github.com/sharkdp/bat/releases/download/v0.26.1/bat-v0.26.1-x86_64-unknown-linux-gnu.tar.gz"
-    asset = "bat-v0.26.1-x86_64-unknown-linux-gnu.tar.gz"
-    tool = "bat"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/bat"]
-    tag = "v0.26.1"
-    [installed."sharkdp/bat".options]
-      system = "linux/amd64"
-      upgrade_only = true
-  [installed."shubh-io/DockMate"]
-    repo = "shubh-io/DockMate"
-    target = "shubh-io/DockMate"
-    installed_at = 2026-09-04T11:15:55.904762811-03:00
-    url = "https://github.com/shubh-io/DockMate/releases/download/v0.1.0/dockmate-linux-amd64"
-    asset = "dockmate-linux-amd64"
-    tool = "DockMate"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/DockMate"]
-    tag = "v0.1.0"
-    [installed."shubh-io/DockMate".options]
-      system = "linux/amd64"
-      upgrade_only = true
-  [installed."sst/opencode"]
-    repo = "sst/opencode"
-    target = "sst/opencode"
-    installed_at = 2026-08-18T09:41:34.15046186-03:00
-    url = "https://github.com/anomalyco/opencode/releases/download/v1.17.9/opencode-linux-x64.tar.gz"
-    asset = "opencode-linux-x64.tar.gz"
-    tool = "opencode"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/opencode"]
-    tag = "v1.18.18"
-    [installed."sst/opencode".options]
-      system = "linux/amd64"
-      tag = "v1.17.9"
-      upgrade_only = true
-  [installed."steipete/gogcli"]
-    repo = "steipete/gogcli"
-    target = "steipete/gogcli"
-    installed_at = 2026-09-04T11:22:22.506166944-03:00
-    url = "https://github.com/openclaw/gogcli/releases/download/v0.39.0/gogcli_0.39.0_linux_amd64.tar.gz"
-    asset = "gogcli_0.39.0_linux_amd64.tar.gz"
-    tool = "gogcli"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/gog"]
-    tag = "v0.39.0"
-    [installed."steipete/gogcli".options]
-      system = "linux/amd64"
-      tag = "v0.39.0"
-      upgrade_only = true
-  [installed."tree-sitter/tree-sitter"]
-    repo = "tree-sitter/tree-sitter"
-    target = "tree-sitter/tree-sitter"
-    installed_at = 2026-09-28T08:39:51.835369327-03:00
-    url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.0/tree-sitter-cli-linux-x64.zip"
-    asset = "tree-sitter-cli-linux-x64.zip"
-    tool = "tree-sitter"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/tree-sitter"]
-    tag = "v0.27.0"
-    [installed."tree-sitter/tree-sitter".options]
-      system = "linux/amd64"
-      tag = "v0.27.0"
-      upgrade_only = true
-  [installed."versenilvis/iris"]
-    repo = "versenilvis/iris"
-    target = "versenilvis/iris"
-    installed_at = 2026-09-04T11:19:16.67967164-03:00
-    url = "https://github.com/versenilvis/IRIS/releases/download/v0.6.3/iris_linux_amd64.tar.gz"
-    asset = "iris_linux_amd64.tar.gz"
-    tool = "iris"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/iris"]
-    tag = "v0.6.3"
-    [installed."versenilvis/iris".options]
-      system = "linux/amd64"
-      tag = "v0.6.3"
-      upgrade_only = true
-  [installed."webadderallorg/Recordly"]
-    repo = "webadderallorg/Recordly"
-    target = "webadderallorg/Recordly"
-    installed_at = 2026-09-04T11:15:27.885839252-03:00
-    url = "https://github.com/webadderallorg/Recordly/releases/download/v1.3.3/Recordly-linux-x64.AppImage"
-    asset = "Recordly-linux-x64.AppImage"
-    tool = "Recordly"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/Recordly"]
-    tag = "v1.3.3"
-    [installed."webadderallorg/Recordly".options]
-      system = "linux/amd64"
-      tag = "v1.3.3"
-      upgrade_only = true
-  [installed."ynqa/jnv"]
-    repo = "ynqa/jnv"
-    target = "ynqa/jnv"
-    installed_at = 2026-09-28T08:39:53.602012777-03:00
-    url = "https://github.com/ynqa/jnv/releases/download/v0.7.1/jnv-x86_64-unknown-linux-gnu.tar.xz"
-    asset = "jnv-x86_64-unknown-linux-gnu.tar.xz"
-    tool = "jnv"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/jnv"]
-    tag = "v0.7.1"
-    [installed."ynqa/jnv".options]
-      system = "linux/amd64"
-      tag = "v0.7.1"
-      upgrade_only = true
-  [installed."zellij-org/zellij"]
-    repo = "zellij-org/zellij"
-    target = "zellij-org/zellij"
-    installed_at = 2026-09-04T11:21:03.631007201-03:00
-    url = "https://github.com/zellij-org/zellij/releases/download/v0.45.1/zellij-x86_64-unknown-linux-musl.tar.gz"
-    asset = "zellij-x86_64-unknown-linux-musl.tar.gz"
-    tool = "zellij"
-    extracted_files = ["/home/gmatheu/.local/eget/bin/zellij"]
-    tag = "v0.45.1"
-    [installed."zellij-org/zellij".options]
-      system = "linux/amd64"
-      tag = "v0.45.1"
-      upgrade_only = true
+[installed."F1bonacc1/process-compose"]
+repo = "F1bonacc1/process-compose"
+target = "F1bonacc1/process-compose"
+installed_at = 2026-09-04T11:21:01.633314-03:00
+url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.122.0/process-compose_linux_amd64.tar.gz"
+asset = "process-compose_linux_amd64.tar.gz"
+tool = "process-compose"
+extracted_files = ["/home/gmatheu/.local/eget/bin/process-compose"]
+tag = "v1.122.0"
+
+[installed."F1bonacc1/process-compose".options]
+system = "linux/amd64"
+tag = "v1.122.0"
+upgrade_only = true
+
+[installed."MordechaiHadad/bob"]
+repo = "MordechaiHadad/bob"
+target = "MordechaiHadad/bob"
+installed_at = 2026-11-26T08:40:44.683596827-03:00
+url = "https://github.com/MordechaiHadad/bob/releases/download/v4.3.0/bob-linux-x86_64.zip"
+asset = "bob-linux-x86_64.zip"
+tool = "bob"
+extracted_files = ["/home/gmatheu/.local/eget/bin/bob"]
+tag = "v4.3.0"
+
+[installed."MordechaiHadad/bob".options]
+asset = ["bob-linux-x86_64.zip"]
+tag = "v4.3.0"
+upgrade_only = true
+
+[installed."NeuralNomadsAI/CodeNomad"]
+repo = "NeuralNomadsAI/CodeNomad"
+target = "NeuralNomadsAI/CodeNomad"
+installed_at = 2026-12-13T20:43:12Z
+url = "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v1.3.0/CodeNomad-Electron-linux-x64-1.3.0.deb"
+asset = "CodeNomad-Electron-linux-x64-1.3.0.deb"
+tool = "CodeNomad"
+extracted_files = ["CodeNomad-Electron-linux-x64-1.3.0.deb"]
+tag = "v1.3.0"
+
+[installed."NeuralNomadsAI/CodeNomad".options]
+system = "linux/amd64"
+tag = "v1.3.0"
+upgrade_only = true
+
+[installed."Raymo111/i3lock-color"]
+repo = "Raymo111/i3lock-color"
+target = "Raymo111/i3lock-color"
+installed_at = 2026-09-04T11:18:53.782896327-03:00
+url = "https://github.com/Raymo111/i3lock-color/releases/download/2.13.c.5/i3lock"
+asset = "i3lock"
+tool = "i3lock-color"
+extracted_files = ["/home/gmatheu/.local/eget/bin/i3lock-color"]
+tag = "2.13.c.5"
+
+[installed."Raymo111/i3lock-color".options]
+system = "linux/amd64"
+upgrade_only = true
+
+[installed."Wilfred/difftastic"]
+repo = "Wilfred/difftastic"
+target = "Wilfred/difftastic"
+installed_at = 2026-09-04T11:18:30.312875024-03:00
+url = "https://github.com/Wilfred/difftastic/releases/download/0.70.0/difft-x86_64-unknown-linux-musl.tar.gz"
+asset = "difft-x86_64-unknown-linux-musl.tar.gz"
+tool = "difftastic"
+extracted_files = ["/home/gmatheu/.local/eget/bin/difft"]
+tag = "0.70.0"
+
+[installed."Wilfred/difftastic".options]
+asset = ["difft-x86_64-unknown-linux-musl"]
+tag = "0.70.0"
+upgrade_only = true
+
+[installed."achristmascarl/rainfrog"]
+repo = "achristmascarl/rainfrog"
+target = "achristmascarl/rainfrog"
+installed_at = 2026-11-23T09:47:27.842332373-03:00
+url = "https://github.com/achristmascarl/rainfrog/releases/download/v0.4.7/rainfrog-v0.4.7-x86_64-unknown-linux-gnu.tar.gz"
+asset = "rainfrog-v0.4.7-x86_64-unknown-linux-gnu.tar.gz"
+tool = "rainfrog"
+extracted_files = ["/home/gmatheu/.local/eget/bin/rainfrog"]
+tag = "v0.4.7"
+
+[installed."achristmascarl/rainfrog".options]
+system = "linux/amd64"
+tag = "v0.4.7"
+upgrade_only = true
+
+[installed."agavra/tuicr"]
+repo = "agavra/tuicr"
+target = "agavra/tuicr"
+installed_at = 2026-12-13T20:43:21Z
+url = "https://github.com/agavra/tuicr/releases/download/v0.31.0/tuicr-0.31.0-x86_64-unknown-linux-gnu.tar.gz"
+asset = "tuicr-0.31.0-x86_64-unknown-linux-gnu.tar.gz"
+tool = "tuicr"
+extracted_files = ["/home/gmatheu/.local/eget/bin/tuicr"]
+tag = "v0.31.0"
+
+[installed."agavra/tuicr".options]
+system = "linux/amd64"
+tag = "v0.31.0"
+upgrade_only = true
+
+[installed."alexpasmantier/television"]
+repo = "alexpasmantier/television"
+target = "alexpasmantier/television"
+installed_at = 2026-11-02T10:40:44.668110828-03:00
+url = "https://github.com/alexpasmantier/television/releases/download/0.15.9/tv-0.15.9-x86_64-unknown-linux-gnu.tar.gz"
+asset = "tv-0.15.9-x86_64-unknown-linux-gnu.tar.gz"
+tool = "television"
+extracted_files = ["/home/gmatheu/.local/eget/bin/tv"]
+tag = "0.15.9"
+
+[installed."alexpasmantier/television".options]
+system = "linux/amd64"
+tag = "0.15.9"
+upgrade_only = true
+
+[installed."alvinunreal/tmuxai"]
+repo = "alvinunreal/tmuxai"
+target = "alvinunreal/tmuxai"
+installed_at = 2026-12-13T20:43:27Z
+url = "https://github.com/alvinunreal/tmuxai/releases/download/v2.6.0/tmuxai_Linux_amd64.tar.gz"
+asset = "tmuxai_Linux_amd64.tar.gz"
+tool = "tmuxai"
+extracted_files = ["/home/gmatheu/.local/eget/bin/tmuxai"]
+tag = "v2.6.0"
+
+[installed."alvinunreal/tmuxai".options]
+system = "linux/amd64"
+tag = "v2.6.0"
+upgrade_only = true
+
+[installed."anomalyco/hex"]
+repo = "anomalyco/hex"
+target = "anomalyco/hex"
+installed_at = 2026-12-11T12:03:47.934400299-03:00
+url = "https://github.com/anomalyco/hex/releases/download/v3.8.1/hex-3.8.1-linux-x64"
+asset = "hex-3.8.1-linux-x64"
+tool = "hex"
+extracted_files = ["/home/gmatheu/.local/eget/bin/hex"]
+tag = "v3.8.1"
+
+[installed."anomalyco/hex".options]
+system = "linux/amd64"
+tag = "v3.8.1"
+upgrade_only = true
+
+[installed."ast-grep/ast-grep"]
+repo = "ast-grep/ast-grep"
+target = "ast-grep/ast-grep"
+installed_at = 2026-12-13T20:43:32Z
+url = "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-x86_64-unknown-linux-gnu.zip"
+asset = "app-x86_64-unknown-linux-gnu.zip"
+tool = "ast-grep"
+extracted_files = ["/home/gmatheu/.local/eget/bin/ast-grep"]
+tag = "0.51.4"
+
+[installed."ast-grep/ast-grep".options]
+system = "linux/amd64"
+tag = "0.51.4"
+upgrade_only = true
+
+[installed."atuinsh/atuin"]
+repo = "atuinsh/atuin"
+target = "atuinsh/atuin"
+installed_at = 2026-12-15T15:51:56Z
+url = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-unknown-linux-gnu.tar.gz"
+asset = "atuin-x86_64-unknown-linux-gnu.tar.gz"
+tool = "atuin"
+extracted_files = ["/home/gmatheu/.local/eget/bin/atuin"]
+tag = "v18.28.0"
+
+[installed."atuinsh/atuin".options]
+asset = ["x86_64-unknown-linux-gnu.tar.gz"]
+tag = "v18.28.0"
+upgrade_only = true
+
+[installed."casey/just"]
+repo = "casey/just"
+target = "casey/just"
+installed_at = 2026-11-02T10:44:14.027401681-03:00
+url = "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-x86_64-unknown-linux-musl.tar.gz"
+asset = "just-1.59.0-x86_64-unknown-linux-musl.tar.gz"
+tool = "just"
+extracted_files = ["/home/gmatheu/.local/eget/bin/just"]
+tag = "1.59.0"
+
+[installed."casey/just".options]
+system = "linux/amd64"
+tag = "1.59.0"
+upgrade_only = true
+
+[installed."charmbracelet/crush"]
+repo = "charmbracelet/crush"
+target = "charmbracelet/crush"
+installed_at = 2026-12-13T20:43:48Z
+url = "https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Linux_x86_64.tar.gz"
+asset = "crush_1.0.0_Linux_x86_64.tar.gz"
+tool = "crush"
+extracted_files = ["/home/gmatheu/.local/eget/bin/crush"]
+tag = "v1.0.0"
+
+[installed."charmbracelet/crush".options]
+asset = ["^.sbom.json"]
+system = "linux/amd64"
+tag = "v1.0.0"
+upgrade_only = true
+
+[installed."code-yeongyu/go-claude-code-comment-checker"]
+repo = "code-yeongyu/go-claude-code-comment-checker"
+target = "code-yeongyu/go-claude-code-comment-checker"
+installed_at = 2026-11-23T09:46:11.947132132-03:00
+url = "https://github.com/code-yeongyu/go-claude-code-comment-checker/releases/download/v0.8.2/comment-checker_v0.8.2_linux_amd64.tar.gz"
+asset = "comment-checker_v0.8.2_linux_amd64.tar.gz"
+tool = "go-claude-code-comment-checker"
+extracted_files = ["/home/gmatheu/.local/eget/bin/comment-checker"]
+tag = "v0.8.2"
+
+[installed."code-yeongyu/go-claude-code-comment-checker".options]
+system = "linux/amd64"
+tag = "v0.8.2"
+upgrade_only = true
+
+[installed."dandavison/delta"]
+repo = "dandavison/delta"
+target = "dandavison/delta"
+installed_at = 2026-12-13T20:43:52Z
+url = "https://github.com/dandavison/delta/releases/download/0.23.0/delta-0.23.0-x86_64-unknown-linux-gnu.tar.gz"
+asset = "delta-0.23.0-x86_64-unknown-linux-gnu.tar.gz"
+tool = "delta"
+extracted_files = ["/home/gmatheu/.local/eget/bin/delta"]
+tag = "0.23.0"
+
+[installed."dandavison/delta".options]
+system = "linux/amd64"
+tag = "0.23.0"
+upgrade_only = true
+
+[installed."derailed/k9s"]
+repo = "derailed/k9s"
+target = "derailed/k9s"
+installed_at = 2026-12-13T20:44:00Z
+url = "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Linux_amd64.tar.gz"
+asset = "k9s_Linux_amd64.tar.gz"
+tool = "k9s"
+extracted_files = ["/home/gmatheu/.local/eget/bin/k9s"]
+tag = "v0.60.0"
+
+[installed."derailed/k9s".options]
+system = "linux/amd64"
+tag = "v0.60.0"
+upgrade_only = true
+
+[installed."dlvhdr/gh-dash"]
+repo = "dlvhdr/gh-dash"
+target = "dlvhdr/gh-dash"
+installed_at = 2026-12-09T12:23:26.45724146-03:00
+url = "https://github.com/dlvhdr/gh-dash/releases/download/v4.27.0/gh-dash_v4.27.0_linux-amd64"
+asset = "gh-dash_v4.27.0_linux-amd64"
+tool = "gh-dash"
+extracted_files = ["/home/gmatheu/.local/eget/bin/gh-dash"]
+tag = "v4.27.0"
+
+[installed."dlvhdr/gh-dash".options]
+system = "linux/amd64"
+tag = "v4.27.0"
+upgrade_only = true
+
+[installed."earendil-works/pi"]
+repo = "earendil-works/pi"
+target = "earendil-works/pi"
+installed_at = 2026-12-13T20:44:11Z
+url = "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-linux-x64.tar.gz"
+asset = "pi-linux-x64.tar.gz"
+tool = "pi"
+extracted_files = ["/home/gmatheu/.local/eget/bin/pi"]
+tag = "v1.10.0"
+
+[installed."earendil-works/pi".options]
+system = "linux/amd64"
+tag = "v1.10.0"
+upgrade_only = true
+
+[installed."fcoury/tsql"]
+repo = "fcoury/tsql"
+target = "fcoury/tsql"
+installed_at = 2026-11-26T08:41:14.693241762-03:00
+url = "https://github.com/fcoury/tsql/releases/download/v0.7.0/tsql-x86_64-unknown-linux-gnu.tar.gz"
+asset = "tsql-x86_64-unknown-linux-gnu.tar.gz"
+tool = "tsql"
+extracted_files = ["/home/gmatheu/.local/eget/bin/tsql"]
+tag = "v0.7.0"
+
+[installed."fcoury/tsql".options]
+system = "linux/amd64"
+tag = "v0.7.0"
+upgrade_only = true
+
+[installed."gastownhall/beads"]
+repo = "gastownhall/beads"
+target = "gastownhall/beads"
+installed_at = 2026-12-13T20:44:21Z
+url = "https://github.com/gastownhall/beads/releases/download/v1.4.0/beads_1.4.0_linux_amd64.tar.gz"
+asset = "beads_1.4.0_linux_amd64.tar.gz"
+tool = "beads"
+extracted_files = ["/home/gmatheu/.local/eget/bin/LICENSE"]
+tag = "v1.4.0"
+
+[installed."gastownhall/beads".options]
+system = "linux/amd64"
+tag = "v1.4.0"
+upgrade_only = true
+
+[installed."getpaseo/paseo"]
+repo = "getpaseo/paseo"
+target = "getpaseo/paseo"
+installed_at = 2026-12-13T20:44:25Z
+url = "https://github.com/getpaseo/paseo/releases/download/v0.21.3/latest-linux.yml"
+asset = "latest-linux.yml"
+tool = "paseo"
+extracted_files = ["/home/gmatheu/.local/eget/bin/paseo"]
+tag = "v0.21.3"
+
+[installed."getpaseo/paseo".options]
+system = "linux/amd64"
+tag = "v0.21.3"
+upgrade_only = true
+
+[installed."gmatheu/eget"]
+repo = "gmatheu/eget"
+target = "gmatheu/eget"
+installed_at = 2026-10-16T08:29:44.887125592-03:00
+url = "https://github.com/gmatheu/eget/releases/download/1.4.3/eget_Linux_x86_64.tar.gz"
+asset = "eget_Linux_x86_64.tar.gz"
+tool = "eget"
+extracted_files = ["/home/gmatheu/.local/eget/bin/eget"]
+tag = "1.4.3"
+
+[installed."gmatheu/eget".options]
+system = "linux/amd64"
+tag = "1.4.3"
+upgrade_only = true
+
+[installed."gmatheu/eget-rs"]
+repo = "gmatheu/eget-rs"
+target = "gmatheu/eget-rs"
+installed_at = 2026-12-18T15:24:19Z
+url = "https://github.com/gmatheu/eget-rs/releases/download/v0.3.0/eget-rs-0.3.0-linux_amd64.tar.gz"
+asset = "eget-rs-0.3.0-linux_amd64.tar.gz"
+tool = "eget-rs"
+extracted_files = ["/home/gmatheu/.local/eget/bin/eget-rs"]
+tag = "v0.3.0"
+
+[installed."gmatheu/eget-rs".options]
+system = "linux/amd64"
+tag = "v0.3.0"
+upgrade_only = true
+
+[installed."golangci/golangci-lint"]
+repo = "golangci/golangci-lint"
+target = "golangci/golangci-lint"
+installed_at = 2026-12-13T20:44:30Z
+url = "https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-linux-amd64.deb"
+asset = "golangci-lint-2.16.0-linux-amd64.deb"
+tool = "golangci-lint"
+extracted_files = ["golangci-lint-2.16.0-linux-amd64.deb"]
+tag = "v2.16.0"
+
+[installed."golangci/golangci-lint".options]
+system = "linux/amd64"
+tag = "v2.16.0"
+upgrade_only = true
+
+[installed."goreleaser/goreleaser"]
+repo = "goreleaser/goreleaser"
+target = "goreleaser/goreleaser"
+installed_at = 2026-12-13T20:44:36Z
+url = "https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Linux_x86_64.tar.gz"
+asset = "goreleaser_Linux_x86_64.tar.gz"
+tool = "goreleaser"
+extracted_files = ["/home/gmatheu/.local/eget/bin/goreleaser"]
+tag = "v2.20.6"
+
+[installed."goreleaser/goreleaser".options]
+system = "linux/amd64"
+tag = "v2.20.6"
+upgrade_only = true
+
+[installed."graykode/abtop"]
+repo = "graykode/abtop"
+target = "graykode/abtop"
+installed_at = 2026-11-26T08:41:17.761013031-03:00
+url = "https://github.com/graykode/abtop/releases/download/v0.5.5/abtop-x86_64-unknown-linux-gnu.tar.xz"
+asset = "abtop-x86_64-unknown-linux-gnu.tar.xz"
+tool = "abtop"
+extracted_files = ["/home/gmatheu/.local/eget/bin/abtop"]
+tag = "v0.5.5"
+
+[installed."graykode/abtop".options]
+system = "linux/amd64"
+tag = "v0.5.5"
+upgrade_only = true
+
+[installed."hackclub/terminal-wakatime"]
+repo = "hackclub/terminal-wakatime"
+target = "hackclub/terminal-wakatime"
+installed_at = 2026-11-26T08:40:48.574353503-03:00
+url = "https://github.com/hackclub/terminal-wakatime/releases/download/v1.1.5/terminal-wakatime-linux-amd64"
+asset = "terminal-wakatime-linux-amd64"
+tool = "terminal-wakatime"
+extracted_files = ["/home/gmatheu/.local/eget/bin/terminal-wakatime"]
+tag = "v1.1.8"
+
+[installed."hackclub/terminal-wakatime".options]
+system = "linux/amd64"
+upgrade_only = true
+
+[installed."herdrdev/herdr"]
+repo = "herdrdev/herdr"
+target = "herdrdev/herdr"
+installed_at = 2026-11-26T08:41:02.707295866-03:00
+url = "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-linux-x86_64"
+asset = "herdr-linux-x86_64"
+tool = "herdr"
+extracted_files = ["/home/gmatheu/.local/eget/bin/herdr"]
+tag = "v0.9.5"
+
+[installed."herdrdev/herdr".options]
+system = "linux/amd64"
+tag = "v0.9.5"
+upgrade_only = true
+
+[installed."hotovo/aider-desk"]
+repo = "hotovo/aider-desk"
+target = "hotovo/aider-desk"
+installed_at = 2026-12-13T20:45:52Z
+url = "https://github.com/magiksoft/aider-desk/releases/download/v0.96.0/aider-desk-0.96.0-arm64.AppImage"
+asset = "aider-desk-0.96.0-arm64.AppImage"
+tool = "aider-desk"
+extracted_files = ["/home/gmatheu/.local/eget/bin/aider-desk"]
+tag = "v0.96.0"
+
+[installed."hotovo/aider-desk".options]
+asset = ["AppImage"]
+system = "linux/amd64"
+tag = "v0.96.0"
+upgrade_only = true
+
+[installed."https://releases.gitbutler.com/releases/release/0.22.0-3180/linux/x86_64/but"]
+repo = "https://releases.gitbutler.com/releases/release/0.22.0-3180/linux/x86_64/but"
+target = "https://releases.gitbutler.com/releases/release/0.22.0-3180/linux/x86_64/but"
+installed_at = 2026-07-31T09:04:16.884878422-03:00
+url = "https://releases.gitbutler.com/releases/release/0.22.0-3180/linux/x86_64/but"
+asset = "but"
+extracted_files = ["/home/gmatheu/.local/eget/bin/but"]
+
+[installed."https://releases.gitbutler.com/releases/release/0.22.0-3180/linux/x86_64/but".options]
+system = "all"
+upgrade_only = true
+
+[installed."j178/prek"]
+repo = "j178/prek"
+target = "j178/prek"
+installed_at = 2026-12-13T20:45:57Z
+url = "https://github.com/j178/prek/releases/download/v0.6.1/prek-x86_64-unknown-linux-gnu.tar.gz"
+asset = "prek-x86_64-unknown-linux-gnu.tar.gz"
+tool = "prek"
+extracted_files = ["/home/gmatheu/.local/eget/bin/prek"]
+tag = "v0.6.1"
+
+[installed."j178/prek".options]
+system = "linux/amd64"
+tag = "v0.6.1"
+upgrade_only = true
+
+[installed."jdx/mise"]
+repo = "jdx/mise"
+target = "jdx/mise"
+installed_at = 2026-12-13T20:46:56Z
+url = "https://github.com/jdx/mise/releases/download/v2026.12.7/mise-v2026.12.7-linux-x64"
+asset = "mise-v2026.12.7-linux-x64"
+tool = "mise"
+extracted_files = ["/home/gmatheu/.local/eget/bin/mise"]
+tag = "v2026.12.7"
+
+[installed."jdx/mise".options]
+system = "linux/amd64"
+tag = "v2026.12.7"
+upgrade_only = true
+
+[installed."jesseduffield/lazydocker"]
+repo = "jesseduffield/lazydocker"
+target = "jesseduffield/lazydocker"
+installed_at = 2026-11-26T08:40:41.715263477-03:00
+url = "https://github.com/jesseduffield/lazydocker/releases/download/v0.25.2/lazydocker_0.25.2_Linux_x86_64.tar.gz"
+asset = "lazydocker_0.25.2_Linux_x86_64.tar.gz"
+tool = "lazydocker"
+extracted_files = ["/home/gmatheu/.local/eget/bin/lazydocker"]
+tag = "v0.25.2"
+
+[installed."jesseduffield/lazydocker".options]
+system = "linux/amd64"
+upgrade_only = true
+
+[installed."jesseduffield/lazygit"]
+repo = "jesseduffield/lazygit"
+target = "jesseduffield/lazygit"
+installed_at = 2026-12-13T20:47:01Z
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz"
+asset = "lazygit_0.68.0_linux_x86_64.tar.gz"
+tool = "lazygit"
+extracted_files = ["/home/gmatheu/.local/eget/bin/lazygit"]
+tag = "v0.68.0"
+
+[installed."jesseduffield/lazygit".options]
+system = "linux/amd64"
+tag = "v0.68.0"
+upgrade_only = true
+
+[installed."jgm/pandoc"]
+repo = "jgm/pandoc"
+target = "jgm/pandoc"
+installed_at = 2026-11-26T08:40:53.28636971-03:00
+url = "https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-linux-amd64.tar.gz"
+asset = "pandoc-3.14-linux-amd64.tar.gz"
+tool = "pandoc"
+extracted_files = ["/home/gmatheu/.local/eget/bin/pandoc"]
+tag = "3.14"
+
+[installed."jgm/pandoc".options]
+system = "linux/amd64"
+tag = "3.14"
+upgrade_only = true
+
+[installed."jj-vcs/jj"]
+repo = "jj-vcs/jj"
+target = "jj-vcs/jj"
+installed_at = 2026-12-13T20:47:07Z
+url = "https://github.com/jj-vcs/jj/releases/download/v0.48.0/jj-v0.48.0-x86_64-unknown-linux-musl.tar.gz"
+asset = "jj-v0.48.0-x86_64-unknown-linux-musl.tar.gz"
+tool = "jj"
+extracted_files = ["/home/gmatheu/.local/eget/bin/jj"]
+tag = "v0.48.0"
+
+[installed."jj-vcs/jj".options]
+system = "linux/amd64"
+tag = "v0.48.0"
+upgrade_only = true
+
+[installed."joshmedeski/sesh"]
+repo = "joshmedeski/sesh"
+target = "joshmedeski/sesh"
+installed_at = 2026-12-13T20:47:12Z
+url = "https://github.com/joshmedeski/sesh/releases/download/v2.37.0/sesh_Linux_x86_64.tar.gz"
+asset = "sesh_Linux_x86_64.tar.gz"
+tool = "sesh"
+extracted_files = ["/home/gmatheu/.local/eget/bin/sesh"]
+tag = "v2.37.0"
+
+[installed."joshmedeski/sesh".options]
+system = "linux/amd64"
+tag = "v2.37.0"
+upgrade_only = true
+
+[installed."jtroo/kanata"]
+repo = "jtroo/kanata"
+target = "jtroo/kanata"
+installed_at = 2026-09-04T11:15:32.822005154-03:00
+url = "https://github.com/jtroo/kanata/releases/download/v1.12.0/linux-binaries-x64.zip"
+asset = "linux-binaries-x64.zip"
+tool = "kanata"
+extracted_files = ["/home/gmatheu/.local/eget/bin/kanata_linux_cmd_allowed_x64"]
+tag = "v1.12.0"
+
+[installed."jtroo/kanata".options]
+asset = ["linux-binaries-x64.zip"]
+extract_file = "kanata_linux_cmd_allowed_x64"
+tag = "v1.12.0"
+upgrade_only = true
+
+[installed."kenn-io/roborev"]
+repo = "kenn-io/roborev"
+target = "kenn-io/roborev"
+installed_at = 2026-12-13T20:47:20Z
+url = "https://github.com/kenn-io/roborev/releases/download/v0.78.0/roborev_0.78.0_homebrew_linux_amd64.tar.gz"
+asset = "roborev_0.78.0_homebrew_linux_amd64.tar.gz"
+tool = "roborev"
+extracted_files = ["/home/gmatheu/.local/eget/bin/roborev"]
+tag = "v0.78.0"
+
+[installed."kenn-io/roborev".options]
+system = "linux/amd64"
+tag = "v0.78.0"
+upgrade_only = true
+
+[installed."lasantosr/intelli-shell"]
+repo = "lasantosr/intelli-shell"
+target = "lasantosr/intelli-shell"
+installed_at = 2026-12-14T14:17:10Z
+url = "https://github.com/lasantosr/intelli-shell/releases/download/v4.0.0/intelli-shell-x86_64-unknown-linux-gnu.tar.gz"
+asset = "intelli-shell-x86_64-unknown-linux-gnu.tar.gz"
+tool = "intelli-shell"
+extracted_files = ["/home/gmatheu/.local/eget/bin/intelli-shell"]
+tag = "v4.0.0"
+
+[installed."lasantosr/intelli-shell".options]
+asset = ["x86_64-unknown-linux-gnu"]
+tag = "v4.0.0"
+upgrade_only = true
+
+[installed."matthart1983/netwatch"]
+repo = "matthart1983/netwatch"
+target = "matthart1983/netwatch"
+installed_at = 2026-12-13T20:47:39Z
+url = "https://github.com/matthart1983/netwatch/releases/download/v1.0.2/netwatch-linux-x86_64.tar.gz"
+asset = "netwatch-linux-x86_64.tar.gz"
+tool = "netwatch"
+extracted_files = ["/home/gmatheu/.local/eget/bin/netwatch-linux-x86_64"]
+tag = "v1.0.2"
+
+[installed."matthart1983/netwatch".options]
+system = "linux/amd64"
+tag = "v1.0.2"
+upgrade_only = true
+
+[installed."max-sixty/worktrunk"]
+repo = "max-sixty/worktrunk"
+target = "max-sixty/worktrunk"
+installed_at = 2026-12-13T20:47:45Z
+url = "https://github.com/max-sixty/worktrunk/releases/download/v0.84.0/worktrunk-x86_64-unknown-linux-musl.tar.xz"
+asset = "worktrunk-x86_64-unknown-linux-musl.tar.xz"
+tool = "worktrunk"
+extracted_files = ["/home/gmatheu/.local/eget/bin/LICENSE-APACHE"]
+tag = "v0.84.0"
+
+[installed."max-sixty/worktrunk".options]
+system = "linux/amd64"
+tag = "v0.84.0"
+upgrade_only = true
+
+[installed."modem-dev/hunk"]
+repo = "modem-dev/hunk"
+target = "modem-dev/hunk"
+installed_at = 2026-12-13T20:48:09Z
+url = "https://github.com/modem-dev/hunk/releases/download/v0.25.0/hunkdiff-linux-x64.tar.gz"
+asset = "hunkdiff-linux-x64.tar.gz"
+tool = "hunk"
+extracted_files = ["/home/gmatheu/.local/eget/bin/hunk"]
+tag = "v0.25.0"
+
+[installed."modem-dev/hunk".options]
+system = "linux/amd64"
+tag = "v0.25.0"
+upgrade_only = true
+
+[installed."nektos/act"]
+repo = "nektos/act"
+target = "nektos/act"
+installed_at = 2026-11-30T09:57:03.420896224-03:00
+url = "https://github.com/nektos/act/releases/download/v0.2.99/act_Linux_x86_64.tar.gz"
+asset = "act_Linux_x86_64.tar.gz"
+tool = "act"
+extracted_files = ["/home/gmatheu/.local/eget/bin/act"]
+tag = "v0.2.99"
+
+[installed."nektos/act".options]
+system = "linux/amd64"
+tag = "v0.2.99"
+upgrade_only = true
+
+[installed."ollama/ollama"]
+repo = "ollama/ollama"
+target = "ollama/ollama"
+installed_at = 2026-11-02T10:44:10.162457986-03:00
+url = "https://github.com/ollama/ollama/releases/download/v0.40.13/ollama-linux-amd64.tar.zst"
+asset = "ollama-linux-amd64.tar.zst"
+tool = "ollama"
+extracted_files = ["/home/gmatheu/.local/eget/bin/ollama"]
+tag = "v0.40.13"
+
+[installed."ollama/ollama".options]
+asset = ["ollama-linux-amd64.tar.zst"]
+tag = "v0.40.13"
+upgrade_only = true
+
+[installed."open-pencil/open-pencil"]
+repo = "open-pencil/open-pencil"
+target = "open-pencil/open-pencil"
+installed_at = 2026-12-13T20:48:15Z
+url = "https://github.com/open-pencil/open-pencil/releases/download/v0.18.0/latest.json"
+asset = "latest.json"
+tool = "open-pencil"
+extracted_files = ["/home/gmatheu/.local/eget/bin/open-pencil"]
+tag = "v0.18.0"
+
+[installed."open-pencil/open-pencil".options]
+system = "linux/amd64"
+tag = "v0.18.0"
+upgrade_only = true
+
+[installed."orhun/ratty"]
+repo = "orhun/ratty"
+target = "orhun/ratty"
+installed_at = 2026-11-26T08:41:05.574478474-03:00
+url = "https://github.com/orhun/ratty/releases/download/v0.6.0/ratty-x86_64-unknown-linux-gnu.tar.xz"
+asset = "ratty-x86_64-unknown-linux-gnu.tar.xz"
+tool = "ratty"
+extracted_files = ["/home/gmatheu/.local/eget/bin/ratty"]
+tag = "v0.6.0"
+
+[installed."orhun/ratty".options]
+system = "linux/amd64"
+tag = "v0.6.0"
+upgrade_only = true
+
+[installed."peteonrails/voxtype"]
+repo = "peteonrails/voxtype"
+target = "peteonrails/voxtype"
+installed_at = 2026-09-04T11:20:57.565694958-03:00
+url = "https://github.com/peteonrails/voxtype/releases/download/v1.0.1/voxtype-1.0.1-linux-x86_64-osd-gtk4"
+asset = "voxtype-1.0.1-linux-x86_64-osd-gtk4"
+tool = "voxtype"
+extracted_files = ["/home/gmatheu/.local/eget/bin/voxtype"]
+tag = "v1.0.1"
+
+[installed."peteonrails/voxtype".options]
+system = "linux/amd64"
+tag = "v1.0.1"
+upgrade_only = true
+
+[installed."pythops/bluetui"]
+repo = "pythops/bluetui"
+target = "pythops/bluetui"
+installed_at = 2026-11-23T09:46:14.839849772-03:00
+url = "https://github.com/pythops/bluetui/releases/download/v0.8.3/bluetui-x86_64-linux-musl"
+asset = "bluetui-x86_64-linux-musl"
+tool = "bluetui"
+extracted_files = ["/home/gmatheu/.local/eget/bin/bluetui"]
+tag = "v0.8.3"
+
+[installed."pythops/bluetui".options]
+system = "linux/amd64"
+tag = "v0.8.3"
+upgrade_only = true
+
+[installed."rclone/rclone"]
+repo = "rclone/rclone"
+target = "rclone/rclone"
+installed_at = 2026-12-13T20:48:30Z
+url = "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-amd64.deb"
+asset = "rclone-v1.76.1-linux-amd64.deb"
+tool = "rclone"
+extracted_files = ["rclone-v1.76.1-linux-amd64.deb"]
+tag = "v1.76.1"
+
+[installed."rclone/rclone".options]
+system = "linux/amd64"
+tag = "v1.76.1"
+upgrade_only = true
+
+[installed."rohansx/vgx"]
+repo = "rohansx/vgx"
+target = "rohansx/vgx"
+installed_at = 2026-11-26T08:40:37.208011528-03:00
+url = "https://github.com/rohansx/vgx/releases/download/v2.0.0/vgx_linux_amd64"
+asset = "vgx_linux_amd64"
+tool = "vgx"
+extracted_files = ["/home/gmatheu/.local/eget/bin/vgx"]
+tag = "v2.0.0"
+
+[installed."rohansx/vgx".options]
+system = "linux/amd64"
+upgrade_only = true
+
+[installed."rohansx/workz"]
+repo = "rohansx/workz"
+target = "rohansx/workz"
+installed_at = 2026-11-26T08:40:58.20049933-03:00
+url = "https://github.com/rohansx/workz/releases/download/v0.11.0/workz-v0.11.0-x86_64-unknown-linux-gnu.tar.gz"
+asset = "workz-v0.11.0-x86_64-unknown-linux-gnu.tar.gz"
+tool = "workz"
+extracted_files = ["/home/gmatheu/.local/eget/bin/workz"]
+tag = "v0.11.0"
+
+[installed."rohansx/workz".options]
+system = "linux/amd64"
+tag = "v0.11.0"
+upgrade_only = true
+
+[installed."rossmacarthur/sheldon"]
+repo = "rossmacarthur/sheldon"
+target = "rossmacarthur/sheldon"
+installed_at = 2026-12-13T20:48:36Z
+url = "https://github.com/rossmacarthur/sheldon/releases/download/0.8.6/sheldon-0.8.6-x86_64-unknown-linux-musl.tar.gz"
+asset = "sheldon-0.8.6-x86_64-unknown-linux-musl.tar.gz"
+tool = "sheldon"
+extracted_files = ["/home/gmatheu/.local/eget/bin/sheldon"]
+tag = "0.8.6"
+
+[installed."rossmacarthur/sheldon".options]
+system = "linux/amd64"
+tag = "0.8.6"
+upgrade_only = true
+
+[installed."rtk-ai/rtk"]
+repo = "rtk-ai/rtk"
+target = "rtk-ai/rtk"
+installed_at = 2026-11-30T09:57:00.980583961-03:00
+url = "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-x86_64-unknown-linux-musl.tar.gz"
+asset = "rtk-x86_64-unknown-linux-musl.tar.gz"
+tool = "rtk"
+extracted_files = ["/home/gmatheu/.local/eget/bin/rtk"]
+tag = "v1.3.0"
+
+[installed."rtk-ai/rtk".options]
+system = "linux/amd64"
+tag = "v1.3.0"
+upgrade_only = true
+
+[installed."sharkdp/bat"]
+repo = "sharkdp/bat"
+target = "sharkdp/bat"
+installed_at = 2026-12-13T20:48:40Z
+url = "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-musl_0.27.0_musl-linux-amd64.deb"
+asset = "bat-musl_0.27.0_musl-linux-amd64.deb"
+tool = "bat"
+extracted_files = ["bat-musl_0.27.0_musl-linux-amd64.deb"]
+tag = "v0.27.0"
+
+[installed."sharkdp/bat".options]
+system = "linux/amd64"
+tag = "v0.27.0"
+upgrade_only = true
+
+[installed."shubh-io/DockMate"]
+repo = "shubh-io/DockMate"
+target = "shubh-io/DockMate"
+installed_at = 2026-09-04T11:15:55.904762811-03:00
+url = "https://github.com/shubh-io/DockMate/releases/download/v0.1.0/dockmate-linux-amd64"
+asset = "dockmate-linux-amd64"
+tool = "DockMate"
+extracted_files = ["/home/gmatheu/.local/eget/bin/DockMate"]
+tag = "v0.1.0"
+
+[installed."shubh-io/DockMate".options]
+system = "linux/amd64"
+upgrade_only = true
+
+[installed."steipete/gogcli"]
+repo = "steipete/gogcli"
+target = "steipete/gogcli"
+installed_at = 2026-12-13T20:48:49Z
+url = "https://github.com/openclaw/gogcli/releases/download/v0.49.0/gogcli_0.49.0_linux_amd64.tar.gz"
+asset = "gogcli_0.49.0_linux_amd64.tar.gz"
+tool = "gogcli"
+extracted_files = ["/home/gmatheu/.local/eget/bin/gog"]
+tag = "v0.49.0"
+
+[installed."steipete/gogcli".options]
+system = "linux/amd64"
+tag = "v0.49.0"
+upgrade_only = true
+
+[installed."tree-sitter/tree-sitter"]
+repo = "tree-sitter/tree-sitter"
+target = "tree-sitter/tree-sitter"
+installed_at = 2026-12-13T20:48:53Z
+url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.2/tree-sitter-cli-linux-x64.zip"
+asset = "tree-sitter-cli-linux-x64.zip"
+tool = "tree-sitter"
+extracted_files = ["/home/gmatheu/.local/eget/bin/tree-sitter"]
+tag = "v0.27.2"
+
+[installed."tree-sitter/tree-sitter".options]
+system = "linux/amd64"
+tag = "v0.27.2"
+upgrade_only = true
+
+[installed."versenilvis/iris"]
+repo = "versenilvis/iris"
+target = "versenilvis/iris"
+installed_at = 2026-12-13T20:48:57Z
+url = "https://github.com/versenilvis/IRIS/releases/download/v0.8.3/iris_linux_amd64.tar.gz"
+asset = "iris_linux_amd64.tar.gz"
+tool = "iris"
+extracted_files = ["/home/gmatheu/.local/eget/bin/iris"]
+tag = "v0.8.3"
+
+[installed."versenilvis/iris".options]
+system = "linux/amd64"
+tag = "v0.8.3"
+upgrade_only = true
+
+[installed."webadderallorg/Recordly"]
+repo = "webadderallorg/Recordly"
+target = "webadderallorg/Recordly"
+installed_at = 2026-12-13T20:49:39Z
+url = "https://github.com/webadderallorg/Recordly/releases/download/v2.0.0/Recordly-linux-x64.AppImage"
+asset = "Recordly-linux-x64.AppImage"
+tool = "Recordly"
+extracted_files = ["/home/gmatheu/.local/eget/bin/Recordly"]
+tag = "v2.0.0"
+
+[installed."webadderallorg/Recordly".options]
+system = "linux/amd64"
+tag = "v2.0.0"
+upgrade_only = true
+
+[installed."ynqa/jnv"]
+repo = "ynqa/jnv"
+target = "ynqa/jnv"
+installed_at = 2026-09-28T08:39:53.602012777-03:00
+url = "https://github.com/ynqa/jnv/releases/download/v0.7.1/jnv-x86_64-unknown-linux-gnu.tar.xz"
+asset = "jnv-x86_64-unknown-linux-gnu.tar.xz"
+tool = "jnv"
+extracted_files = ["/home/gmatheu/.local/eget/bin/jnv"]
+tag = "v0.7.1"
+
+[installed."ynqa/jnv".options]
+system = "linux/amd64"
+tag = "v0.7.1"
+upgrade_only = true
+
+[installed."zellij-org/zellij"]
+repo = "zellij-org/zellij"
+target = "zellij-org/zellij"
+installed_at = 2026-12-13T20:49:47Z
+url = "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-x86_64-unknown-linux-musl.tar.gz"
+asset = "zellij-x86_64-unknown-linux-musl.tar.gz"
+tool = "zellij"
+extracted_files = ["/home/gmatheu/.local/eget/bin/zellij"]
+tag = "v0.46.1"
+
+[installed."zellij-org/zellij".options]
+system = "linux/amd64"
+tag = "v0.46.1"
+upgrade_only = true
