@@ -1,0 +1,41 @@
+# Configuration for shell integration hotkeys.
+# These hotkeys trigger Intelli-Shell features directly from your shell command line.
+#
+# Unlike TUI keybindings, shell hotkeys must be a single key combination
+# in the format `ctrl-<char>` or `alt-<char>` (e.g., "ctrl-space", "alt-s").
+[hotkeys]
+# Trigger search mode to find and execute stored commands
+search = "ctrl-h"
+# Bookmark the current command line buffer
+bookmark = "ctrl-b"
+# Trigger variable replacement mode for templates in the buffer
+variable = "ctrl-l"
+# Trigger AI fix mode for the command currently in the input buffer
+fix = "ctrl-x"
+
+# Assign models to tasks by their alias (which must be defined in the Model Catalog below)
+[ai.models]
+# The alias of the model to use for generating command templates from natural language
+suggest = "main"
+# The alias of the model used to fix or explain a failing command
+fix = "main"
+# The alias of the model to use when importing commands
+import = "main"
+# The alias of the model to use when generating a command for a dynamic variable completion
+completion = "main"
+# The alias of a model to use as a fallback if the primary model fails due to rate limits
+fallback = "fallback"
+
+[ai]
+enabled = true
+
+
+[ai.catalog.main]
+provider = "openai"
+model = "mimo-v2.6-flash"
+url = "https://token-plan-sgp.xiaomimimo.com/v1"
+api_key_env= "XIAOMIMIMO_API_KEY"
+
+[ai.catalog.fallback]
+provider = "anthropic"
+model = "haiku"

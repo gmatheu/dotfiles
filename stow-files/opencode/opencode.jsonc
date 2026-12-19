@@ -1,43 +1,56 @@
 {
   "$schema": "https://opencode.ai/config.json",
   // "model": "opencode-go/kimi-k2.7",
-  "model": "xiaomi-token-plan-sgp/mimo-v2.5",
+  "model": "xiaomi-token-plan-sgp/mimo-v2.6-flash",
 
   "disabled_providers": ["openai", "gemini"],
-  "plugin": [
-    "opencode-wakatime",
-    "@mohak34/opencode-notifier@latest",
-    "oh-my-openagent@latest",
-  ],
-  "skills": {
-    "urls": ["https://agents.stackoverflow.com/"],
-  },
+  "plugins": ["opencode-wakatime", "@mohak34/opencode-notifier@latest"],
+  "skills": ["https://agents.stackoverflow.com/"],
   "mcp": {
-    "playwright-mcp": {
-      "type": "remote",
-      "url": "http://localhost:8931/mcp",
+    "servers": {
+      "playwright-mcp": {
+        "type": "remote",
+        "url": "http://localhost:8931/mcp",
+      },
+    },
+    "gsd": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "-p",
+        "@opengsd/gsd-core",
+        "gsd-mcp-server",
+        "--no-prompts"
+      ],
+      "enabled": true
     },
   },
-  "permission": {
-    "read": {
-      "~/.config/opencode/get-shit-done/*": "allow",
+  "permissions": [
+    { "action": "external_directory", "resource": "*", "effect": "ask" },
+    {
+      "action": "read",
+      "resource": "~/.config/opencode/get-shit-done/*",
+      "effect": "allow",
     },
-    "external_directory": {
-      "~/.config/opencode/get-shit-done/*": "allow",
+    {
+      "action": "external_directory",
+      "resource": "~/.config/opencode/get-shit-done/*",
+      "effect": "allow",
     },
-  },
-  "provider": {
+  ],
+  "providers": {
     "llama.cpp": {
-      "npm": "@ai-sdk/openai-compatible",
+      "package": "aisdk:@ai-sdk/openai-compatible",
       "name": "llama.cpp (local)",
-      "options": {
+      "settings": {
         "baseURL": "http://127.0.0.1:8080/v1",
       },
     },
     "ollama": {
-      "npm": "@ai-sdk/openai-compatible",
+      "package": "aisdk:@ai-sdk/openai-compatible",
       "name": "Ollama",
-      "options": {
+      "settings": {
         "baseURL": "http://localhost:11434/v1",
       },
       "models": {
@@ -46,5 +59,13 @@
         },
       },
     },
+  },
+  "permission": {
+    "read": {
+      "~/.config/opencode/gsd-core/*": "allow"
+    },
+    "external_directory": {
+      "~/.config/opencode/gsd-core/*": "allow"
+    }
   },
 }
