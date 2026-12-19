@@ -5,3 +5,5 @@ configuration {
   icon-theme:         "Papirus";
   matching: "fuzzy";
 }
+
+@theme "/usr/share/rofi/themes/Adapta-Nokto.rasi"
