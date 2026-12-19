@@ -306,7 +306,7 @@ export FZF_DEFAULT_COMMAND="rg --files --hidden --follow --glob '!.git'"
 INTELLI_HOME=${HOME}/.local/share/intelli-shell
 # export INTELLI_SEARCH_HOTKEY=\\C-@
 # export INTELLI_LABEL_HOTKEY=\\C-l
-export INTELLI_BOOKMARK_HOTKEY=\\C-n
+# export INTELLI_BOOKMARK_HOTKEY=\\C-n
 # export INTELLI_SKIP_ESC_BIND=0
 alias intelli-shell="${HOME}/.local/eget/bin/intelli-shell"
 # source $INTELLI_HOME/bin/intelli-shell.sh
@@ -362,3 +362,6 @@ export PATH="/home/gmatheu/.git-ai/bin:$PATH"
 
 # tmux-spotlight standalone launch
 alias tsp='/home/gmatheu/.tmux/plugins/tmux-spotlight/scripts/switcher.sh'
+
+# Hermes Agent command
+case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac

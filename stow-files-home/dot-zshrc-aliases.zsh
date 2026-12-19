@@ -64,6 +64,11 @@ alias gbr=__git_branch_remote_switch
 __git_set_upstream() { git branch --set-upstream-to=origin/$(git branch --show-current) $(git branch --show-current) }
 
 alias gscb='git branch --show-current'
+# git show previous branch
+alias gspb="git name-rev @{-1} --name-only | grep -v '^$'"
+
+alias gsv='gh stack view'
+alias ghsv='gh stack view'
 ## end: git
 
 
@@ -84,19 +89,19 @@ alias trw=trwb
 
 ## GitHub CLI (gh) aliases
 # Auto-switch gh auth based on git remote owner
-autoload -Uz quotedisplay
-__GH_BIN=$(command -v gh)
-function gh() {
-  # Skip auth check for auth commands to avoid recursion
-  if [[ "$1" != "auth" ]]; then
-    local repo_owner=$(git remote get-url origin 2>/dev/null | sed -E 's#.*github\.com[:/]##;s#\.git$##;s#/.*##')
-    local current_user=$($__GH_BIN api user 2>/dev/null | jq -r '.login')
-    if [[ -n "$repo_owner" && -n "$current_user" && "$repo_owner" != "$current_user" ]]; then
-      $__GH_BIN auth switch --user "$repo_owner" 2>/dev/null
-    fi
-  fi
-  "$__GH_BIN" "$@"
-}
+# autoload -Uz quotedisplay
+# __GH_BIN=$(command -v gh)
+# function gh() {
+#   # Skip auth check for auth commands to avoid recursion
+#   if [[ "$1" != "auth" ]]; then
+#     local repo_owner=$(git remote get-url origin 2>/dev/null | sed -E 's#.*github\.com[:/]##;s#\.git$##;s#/.*##')
+#     local current_user=$($__GH_BIN api user 2>/dev/null | jq -r '.login')
+#     if [[ -n "$repo_owner" && -n "$current_user" && "$repo_owner" != "$current_user" ]]; then
+#       $__GH_BIN auth switch --user "$repo_owner" 2>/dev/null
+#     fi
+#   fi
+#   "$__GH_BIN" "$@"
+# }
 
 function __gh_pr_create_with_title() {
   local title=$(git log -1 --pretty=%B)
