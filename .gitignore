@@ -11,7 +11,6 @@ fonts
 # Ignore files created by this repository
 *.old
 #ln-remote-chunk:end
-rofi
 .aider*
 /stow-files/tmux-palette/palettes/password-store.json
 .sofa/
