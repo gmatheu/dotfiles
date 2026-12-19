@@ -18,3 +18,4 @@ fonts
 /.omo/run-continuation
 /stow-files-home/.omo/codegraph
 /stow-files-home/.omo/lsp-daemon
+/graft/.cache
