@@ -1,0 +1,35 @@
+[
+{   // polybar bar/main
+    "name": "bottom-left", "output": ["eDP-1"], "position": "bottom", "height": 24,
+    "width": "48%", "margin-right": "52%", "margin-bottom": 4,
+    "modules-left": ["hyprland/workspaces"]
+},
+{   // polybar bar/right
+    "name": "bottom-right", "output": ["eDP-1"], "position": "bottom", "height": 24,
+    "width": "50%", "margin-left": "50%", "margin-bottom": 4,
+    "modules-right": ["disk", "pulseaudio", "hyprland/language", "memory", "cpu", "network", "battery", "clock", "tray"]
+},
+{   // polybar bar/external
+    "name": "external", "output": ["!eDP-1"], "position": "bottom", "height": 24,
+    "modules-left": ["hyprland/workspaces"],
+    "modules-right": ["disk", "pulseaudio", "hyprland/language", "memory", "cpu", "network", "battery", "clock"]
+},
+{   "hyprland/workspaces": {
+        "format": "{name}", "format-window-separator": " ",
+        "persistent-workspaces": {"*": ["1:term", "2:browser", "3:three", "4:teams", "5:five", "6:six", "7:seven", "8:remote", "9", "10:etc"]},
+        "on-scroll-up": "hyprctl dispatch workspace e+1",
+        "on-scroll-down": "hyprctl dispatch workspace e-1"
+    },
+    "disk": {"/": {"interval": 25, "format": "<span foreground='#F0C674'>/</span> {percentage_used}%"}},
+    "pulseaudio": {"format-volume-prefix": "VOL ", "format-volume": "{volume}%", "format-muted": "muted", "scroll-step": 10, "on-click-right": "pavucontrol"},
+    "hyprland/language": {"format-en": "us"},
+    "memory": {"interval": 2, "format": "RAM {percentage}%"},
+    "cpu": {"interval": 2, "format": "CPU {load}%"},
+    "network": {"interval": 5, "format-connected": "<span foreground='#F0C674'>SSID</span> {essid}", "format-disconnected": "<span foreground='#707880'>disconnected</span>"},
+    "battery": {"interval": 5, "bat": "BAT1", "adapter": "ACAD", "states": {"full": 90, "warning": 15},
+        "format-charging": "⚡ {capacity}%", "format-discharging": "{icon} {capacity}%", "format-full": "100%",
+        "format-icons": ["","","","",""]},
+    "clock": {"interval": 1, "format": "{:%H:%M}", "tooltip-format": "{:%Y-%m-%d %H:%M:%S}"},
+    "tray": {"icon-size": 16, "spacing": 4}
+}
+]

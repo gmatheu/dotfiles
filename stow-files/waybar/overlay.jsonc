@@ -1,0 +1,21 @@
+{   // polybar bar/top, drawn over windows like override-redirect = true
+    "name": "top-overlay", "output": ["eDP-1"], "position": "top", "layer": "top", "exclusive": false,
+    "height": 15, "width": "30%", "margin-left": "70%", "margin-top": 5,
+    "modules-right": ["custom/agents-monitor", "memory", "cpu", "custom/cpu-load", "custom/network-traffic", "custom/battery"],
+
+    // The custom scripts loop themselves: no interval, waybar keeps reading their output.
+    "memory": {"interval": 2, "format": "<span foreground='#F0C674'>RAM</span> {percentage}%"},
+    "cpu": {"interval": 2, "format": "<span foreground='#F0C674'>CPU</span> {load}%"},
+    "custom/agents-monitor": {"exec": "BAR_BACKEND=waybar ~/.config/polybar/scripts/agents-monitor.sh", "return-type": "json",
+        "on-click-left": "bash ~/.config/polybar/scripts/agents-monitor-notify-send.sh",
+        "on-click-right": "bash ~/.config/polybar/scripts/agents-monitor-popup.sh"},
+    "custom/cpu-load": {"exec": "BAR_BACKEND=waybar ~/.config/polybar/scripts/cpu-load.sh", "return-type": "json",
+        "on-click-left": "pkill -USR1 -f 'polybar/scripts/cpu-load.sh'",
+        "on-click-right": "bash ~/.config/polybar/scripts/cpu-monitor-popup.sh"},
+    "custom/network-traffic": {"exec": "BAR_BACKEND=waybar ~/.config/polybar/scripts/network-traffic.sh", "return-type": "json",
+        "on-click-left": "pkill -USR1 -f 'polybar/scripts/network-traffic.sh'",
+        "on-click-right": "bash ~/.config/polybar/scripts/network-monitor-popup.sh"},
+    "custom/battery": {"exec": "BAR_BACKEND=waybar ~/.config/polybar/scripts/battery.sh", "return-type": "json",
+        "on-click-left": "pkill -USR1 -f 'polybar/scripts/battery.sh'",
+        "on-click-right": "bash ~/.config/polybar/scripts/network-monitor-popup.sh"}
+}

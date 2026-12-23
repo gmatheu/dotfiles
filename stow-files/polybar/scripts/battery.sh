@@ -1,5 +1,7 @@
 #!/bin/bash
 
+. "$(dirname "$(readlink -f "$0")")/_bar.sh"
+
 ramp_load_0=""
 ramp_load_1=""
 ramp_load_2=""
@@ -29,13 +31,13 @@ colorize_value() {
 	int_value=$(printf '%.*f\n' 0 "$value")
 	relative_value=${int_value}
 	if [[ $relative_value -lt 15 ]]; then
-		echo -n "%{F${bar_used_foreground_0}}${text}%{F-}"
+		colour "$bar_used_foreground_0" "$text"
 	elif [[ $relative_value -lt 25 ]]; then
-		echo -n "%{F${bar_used_foreground_1}}${text}%{F-}"
+		colour "$bar_used_foreground_1" "$text"
 	elif [[ $relative_value -lt 60 ]]; then
-		echo -n "%{F${bar_used_foreground_2}}${text}%{F-}"
+		colour "$bar_used_foreground_2" "$text"
 	else
-		echo -n "%{F${bar_used_foreground_3}}${text}%{F-}"
+		colour "$bar_used_foreground_3" "$text"
 	fi
 }
 
@@ -71,10 +73,10 @@ while true; do
 
 	if [[ $show_numbers = 'true' ]]; then
 		value=$(colorize_value "$battery_level"% "${battery_level}% $(graph_load "$battery_level") ${battery_status}")
-		echo "${value} "
+		bar_emit "${value} "
 	else
 		value=$(colorize_value "$battery_level" "$(graph_load "$battery_level") ${icon}")
-		echo "${value} "
+		bar_emit "${value} "
 	fi
 	sleep 120 &
 	sleep_pid=$!

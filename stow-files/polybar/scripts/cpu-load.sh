@@ -1,5 +1,7 @@
 #!/bin/bash
 
+. "$(dirname "$(readlink -f "$0")")/_bar.sh"
+
 ramp_load_0="▁"
 ramp_load_1="▂"
 ramp_load_2="▃"
@@ -33,13 +35,13 @@ colorize_value() {
   int_value=$(printf '%.*f\n' 0 "$value")
   relative_value=$((int_value * 100 / cpus))
   if [[ $relative_value -lt 25 ]]; then
-    echo -n "%{F${bar_used_foreground_0}}${text}%{F-}"
+    colour "$bar_used_foreground_0" "$text"
   elif [[ $relative_value -lt 50 ]]; then
-    echo -n "%{F${bar_used_foreground_1}}${text}%{F-}"
+    colour "$bar_used_foreground_1" "$text"
   elif [[ $relative_value -lt 75 ]]; then
-    echo -n "%{F${bar_used_foreground_2}}${text}%{F-}"
+    colour "$bar_used_foreground_2" "$text"
   else
-    echo -n "%{F${bar_used_foreground_3}}${text}%{F-}"
+    colour "$bar_used_foreground_3" "$text"
   fi
 }
 
@@ -72,12 +74,12 @@ while true; do
     _1_min_output=$(colorize_value "$_1_min" "$(graph_load "$_1_min"):$_1_min")
     _5_min_output=$(colorize_value "$_5_min" "$(graph_load "$_5_min"):$_5_min")
     _10_min_output=$(colorize_value "$_10_min" "$(graph_load "$_10_min"):$_10_min")
-    echo "$_1_min_output $_5_min_output $_10_min_output"
+    bar_emit "$_1_min_output $_5_min_output $_10_min_output"
   else
     _1_min_output=$(colorize_value "$_1_min" "$(graph_load "$_1_min")")
     _5_min_output=$(colorize_value "$_5_min" "$(graph_load "$_5_min")")
     _10_min_output=$(colorize_value "$_10_min" "$(graph_load "$_10_min")")
-    echo "$_1_min_output$_1_min_output$_5_min_output$_5_min_output$_10_min_output$_10_min_output"
+    bar_emit "$_1_min_output$_1_min_output$_5_min_output$_5_min_output$_10_min_output$_10_min_output"
   fi
   sleep 1 &
   sleep_pid=$!

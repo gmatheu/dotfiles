@@ -1,0 +1,62 @@
+* {
+    font-family: "Fira Code", "FiraMono Nerd Font";
+    font-weight: bold;
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(40, 42, 46, 0.67);
+    color: #C5C8C6;
+    border: 2px solid #d3869b;
+    border-radius: 12px;
+}
+
+window#waybar.bottom-right { border-width: 1px; }
+
+window#waybar.external {
+    border: none;
+    border-radius: 6px;
+    font-size: 11px;
+}
+
+window#waybar.top-overlay {
+    background: rgba(17, 40, 42, 0.07);
+    border-width: 1px;
+    font-size: 12px;
+}
+
+#workspaces button {
+    padding: 0 3px;
+    color: #C5C8C6;
+    background: transparent;
+    border: none;
+}
+
+#workspaces button.current,
+#workspaces button.active {
+    color: #ffffff;
+    background: #3f3f3f;
+    border-bottom: 2px solid #fba922;
+}
+
+#workspaces button.persistent { color: #707880; }
+
+#workspaces button.urgent {
+    color: #000000;
+    background: #bd2c40;
+}
+
+#disk,
+#pulseaudio,
+#language,
+#memory,
+#cpu,
+#network,
+#battery,
+#clock,
+#tray,
+#custom-agents-monitor,
+#custom-cpu-load,
+#custom-network-traffic,
+#custom-battery { padding: 0 4px; }

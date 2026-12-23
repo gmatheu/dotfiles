@@ -1,5 +1,7 @@
 #!/bin/bash
 
+. "$(dirname "$(readlink -f "$0")")/_bar.sh"
+
 ramp_load_0="▁"
 ramp_load_1="▂"
 ramp_load_2="▃"
@@ -58,15 +60,15 @@ find_agents() {
 		   elif .status == "done"    then "'"$completed_foreground"'"
 		   elif .status == "error"   then "'"$error_foreground"'"
 		   else "'"$idle_foreground"'" end) as $color
-		| "\(.ts)|%{F\($color)}\($icon)%{F-}"
+			| "\(.ts)|\($color)|\($icon)"
 	')
 
 	if [[ -n "$message" ]]; then
 		local result=""
-		while IFS='|' read -r _ts glyph; do
-			result+="$glyph"
+		while IFS='|' read -r _ts color glyph; do
+			result+="$(colour "$color" "$glyph")"
 		done <<<"$message"
-		echo "$result"
+		bar_emit "$result"
 	fi
 }
 

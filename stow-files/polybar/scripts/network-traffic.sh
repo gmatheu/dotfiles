@@ -1,5 +1,7 @@
 #!/bin/bash
 
+. "$(dirname "$(readlink -f "$0")")/_bar.sh"
+
 print_bytes() {
     # if [ "$1" -eq 0 ] || [ "$1" -lt 1000 ]; then
     #     bytes="0 kB/s"
@@ -55,7 +57,7 @@ while true; do
         bytes[past_tx_$interface]=${bytes[now_tx_$interface]}
     done
 
-    echo "↓$(print_bytes $down) ↑$(print_bytes $up) ${signal}%"
+    bar_emit "↓$(print_bytes $down) ↑$(print_bytes $up) ${signal}%"
 
     sleep $INTERVAL
 done
