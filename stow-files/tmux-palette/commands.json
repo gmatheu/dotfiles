@@ -11,5 +11,23 @@
     "description": "tmux-pstree",
     "category": "Tools",
     "action": { "popup": "~/.config/tmux/bin/tmux-pstree" }
+  },
+  {
+    "icon": "",
+    "title": "modulos-down",
+    "description": "Shutdown Modulos local environment",
+    "category": "Tools",
+    "action": {
+      "shell": "tmux send-keys -t modulos:1.2 'C-c' Enter && tmux send-keys -t modulos:1.2 'make stop-local' Enter"
+    }
+  },
+  {
+    "icon": "",
+    "title": "smrtcmpny-down",
+    "description": "Shutdown smrtcmpny local environment",
+    "category": "Tools",
+    "action": {
+      "shell": "tmux send-keys -t smrtcmpny:9.1 'C-c' Enter && tmux send-keys -t smrtcmpny:9.3 'C-c' Enter"
+    }
   }
 ]
