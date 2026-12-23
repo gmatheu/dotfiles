@@ -2,11 +2,21 @@ version: "0.5"
 
 processes:
   i3_bar:
-    command: polybar top
+    # Idles under Hyprland: hypr-bar starts the waybar overlay instead
+    command: bash -c 'pidof -x i3 >/dev/null && exec polybar top || sleep infinity'
+    availability:
+      restart: always
     restart: always
   battery_monitor:
     command: bash ${HOME}/.config/i3/bin/i3-battery-monitor-watcher ${HOME}/.config/i3/bin
     restart: always
+  hex:
+    command: ${HOME}/.local/eget/bin/hex service
+    availability:
+      restart: always
+    liveness_probe:
+      exec:
+        command: "[ $(hex status | grep Capture | tr -s ' ' | cut -d ' ' -f 2) = 'idle' ]"
   playwright_mcp:
     command: bunx @playwright/mcp@latest --port 8931 --cdp-endpoint http://127.0.0.1:9222
     # restart: always
@@ -17,6 +27,14 @@ processes:
   ai_subs_refresh:
     command: timeout 2m bash -c 'source ~/.nvm/nvm.sh && npm run fetch'
     working_dir: ${HOME}/Documents/misc/quickshell/ai-subs-monitor
+    schedule:
+      interval: "60m"
+      run_on_start: true
+      # cron: "*/5 * * * *"
+      # timezone: "UTC"
+  omarchy-agent-usage-update:
+    command: timeout 1m zsh -c 'direnv allow && ./bin/omarchy-agent-usage-update'
+    working_dir: ${HOME}/Documents/misc/quickshell/ai-subs-monitor/omarchy
     schedule:
       interval: "60m"
       run_on_start: true
