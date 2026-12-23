@@ -64,6 +64,11 @@ tmux:
 i3:
 	sudo nala install -y i3 i3lock i3lock-fancy polybar feh rofi pulseaudio-utils libnotify-bin light dunst flameshot picom xdotool arandr
 
+hypr:
+	sudo nala install -y hyprland hyprland-dev hyprlock hypridle hyprpaper xdg-desktop-portal-hyprland waybar slurp wshowkeys wayvnc cmake git
+hypr-setup: hypr stow
+	${HOME}/.config/hypr/bin/hypr-build-hy3
+
 eget:
 	mkdir -p ${HOME}/.local/eget/bin
 	wget --no-clobber https://github.com/zyedidia/eget/releases/download/v1.3.4/eget-1.3.4-linux_amd64.tar.gz
