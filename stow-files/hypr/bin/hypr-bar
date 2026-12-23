@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Restart waybar: the three bottom bars (config.jsonc) and the top overlay (overlay.jsonc).
+set -euo pipefail
+
+pkill -x waybar || true
+while pgrep -x waybar >/dev/null; do sleep 0.2; done
+
+waybar -c "$HOME/.config/waybar/config.jsonc" >/tmp/waybar.log 2>&1 &
+waybar -c "$HOME/.config/waybar/overlay.jsonc" >/tmp/waybar-overlay.log 2>&1 &

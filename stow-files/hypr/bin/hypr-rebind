@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# usage: hypr-rebind <key-label> <dispatcher> [args...]
+# Logs the bind to ~/.keymap-stats.i3.log like i3-rebindsym does, then dispatches it.
+# Selecting the workspace that is already active switches back to the previous one
+# (i3 workspace_auto_back_and_forth; needs binds:allow_workspace_cycles).
+set -euo pipefail
+
+usage() {
+	echo "usage: ${0##*/} <key-label> <dispatcher> [args...]" >&2
+	exit 1
+}
+[ $# -ge 2 ] || usage
+
+key=$1
+shift
+
+log=$HOME/.keymap-stats.i3.log
+{
+	echo "[$(date -Iseconds)][debug][$key $*]"
+	echo "[$(date -Iseconds)][key:$key][$*]"
+} >>"$log"
+
+if [ "$1" = workspace ] && [ $# -eq 2 ] &&
+	[ "${2#name:}" = "$(hyprctl -j activeworkspace | jq -r .name)" ]; then
+	set -- workspace previous
+fi
+
+hyprctl dispatch "$@" >/dev/null

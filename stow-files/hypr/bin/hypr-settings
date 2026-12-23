@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# Same tail as i3-settings: keyboard/touchpad options come from hyprland.conf instead of X11.
+set -euo pipefail
+
+systemctl --user restart kanata.service
+kanata_detail=$(systemctl --user status kanata.service | grep Active || true)
+systemctl --user stop espanso.service
+espanso_detail=$(systemctl --user status espanso.service | grep Active || true)
+
+# Keep in sync with the `input` block of hyprland.conf
+TYPEMATIC_DELAY=200
+TYPEMATIC_RATE=60
+DETAIL="
+Keyboard: ${TYPEMATIC_DELAY}ms delay, ${TYPEMATIC_RATE}hz rate
+
+Kanata: ${kanata_detail}
+Espanso: ${espanso_detail}
+"
+notify-send "[Hyprland] Settings applied" "$DETAIL"
+
+sudo chmod a+w /sys/class/backlight/intel_backlight/brightness

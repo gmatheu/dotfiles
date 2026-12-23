@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Rename the active workspace (i3: mod+n with i3-input).
+set -euo pipefail
+
+name=$(rofi -dmenu -p 'New name for this workspace: ')
+[ -n "$name" ] || exit 0
+hyprctl dispatch renameworkspace "$(hyprctl -j activeworkspace | jq -r .id)" "$name" >/dev/null

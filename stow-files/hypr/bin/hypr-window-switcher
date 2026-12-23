@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Switch to an open window with rofi (i3: rofi `window` mode, which only lists X11 windows).
+set -euo pipefail
+
+list=$(hyprctl -j clients | jq -r '.[] | select(.mapped == true) | "\(.address)\t\(.class): \(.title)"')
+[ -n "$list" ] || exit 0
+
+pick=$(printf '%s\n' "$list" | cut -f2- | rofi -dmenu -i -matching fuzzy -p Windows) || exit 0
+[ -n "$pick" ] || exit 0
+
+addr=$(printf '%s\n' "$list" | grep -F "$pick" | head -1 | cut -f1)
+hyprctl dispatch focuswindow "address:$addr" >/dev/null

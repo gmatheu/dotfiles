@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# Build the hy3 plugin against the installed Hyprland headers (package hyprland-dev)
+# and install it to ~/.local/share/hypr/plugins/hy3.so, where hyprland.conf loads it from.
+# Rerun after every Hyprland package upgrade.
+set -euo pipefail
+
+repo=https://github.com/outfoxxed/hy3
+out=$HOME/.local/share/hypr/plugins/hy3.so
+
+# hy3 publishes one tag per Hyprland release: hl<major.minor.patch>
+version=$(Hyprland --version-json 2>/dev/null | jq -r .version)
+tag=$(git ls-remote --tags "$repo" | sed 's|.*refs/tags/||; s/\^{}//' | grep -E "^hl${version%.*}\." | sort -V | tail -1)
+[ -n "$tag" ] || {
+	echo "hypr-build-hy3: no hy3 tag for Hyprland $version" >&2
+	exit 1
+}
+
+build=$(mktemp -d)
+trap 'rm -rf "$build"' EXIT
+
+git clone -q --depth 1 --branch "$tag" "$repo" "$build/hy3" 2>/dev/null
+cmake -S "$build/hy3" -B "$build/hypr/build" -DCMAKE_BUILD_TYPE=Release >/dev/null
+cmake --build "$build/hypr/build" -j >/dev/null
+
+mkdir -p "$(dirname "$out")"
+cp "$build/hypr/build/libhy3.so" "$out"
+echo "hy3 $tag built for Hyprland $version: $out"

@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+# usage: hypr-screenkey [bottom|top|stop]
+# Keystroke overlay with wshowkeys (i3: screenkey). There is no region selection
+# and no per-monitor placement: wshowkeys draws on every output.
+set -euo pipefail
+
+action=${1:-}
+if [ -z "$action" ]; then
+	menu="bottom: Show keys at the bottom
+top: Show keys at the top
+stop: Kill current wshowkeys (pid:$(pgrep -x wshowkeys || true))"
+	action=$(printf '%s\n' "$menu" | rofi -width 500 -dmenu -p 'Screenkey:' | cut -d ':' -f 1)
+fi
+
+case $action in
+bottom)
+	pkill -x wshowkeys || true
+	wshowkeys -b >/dev/null 2>&1 &
+	;;
+top)
+	pkill -x wshowkeys || true
+	wshowkeys -t >/dev/null 2>&1 &
+	;;
+stop)
+	pkill -x wshowkeys || true
+	;;
+*)
+	notify-send -u critical -t 3000 "Screenkey" "Unknown action: $action"
+	;;
+esac

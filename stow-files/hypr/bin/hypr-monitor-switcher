@@ -1,0 +1,75 @@
+#!/usr/bin/env bash
+# Two-step rofi menu to arrange outputs (i3: rofi-monitor-selector on xrandr).
+# Step 1 picks an output, step 2 what to do with it:
+#   Alone / Right of T / Left of T / Above T / Below T   (T = any other active output)
+#   Disable, Primary                                     (only when the chosen output is active)
+# The chosen output keeps its preferred mode and automatic scale.
+set -euo pipefail
+
+theme=$HOME/.config/rofi/monitor-switcher.rasi
+
+menu() { rofi -dmenu -i -theme "$theme" "$@"; }
+
+monitors=$(hyprctl -j monitors all)
+
+# Step 1: active outputs, "*" marks the focused one
+active=$(jq -r '.[] | select(.disabled == false) | "\(.name)\(if .focused then " *" else "" end)"' <<<"$monitors")
+chosen=$(printf '%s\n' "$active" | menu -p 'Select output' | sed 's/ \*$//')
+[ -n "$chosen" ] || exit 0
+
+# Step 2
+chosen_active=$(jq -r --arg c "$chosen" '.[] | select(.name == $c) | .disabled == false' <<<"$monitors")
+others=$(jq -r --arg c "$chosen" '.[] | select(.disabled == false and .name != $c) | .name' <<<"$monitors")
+
+actions="Alone"
+[ "$chosen_active" = true ] && actions="Disable\n$actions\nPrimary"
+for t in $others; do
+	actions+="\nRight of $t\nLeft of $t\nAbove $t\nBelow $t"
+done
+action=$(printf '%b\n' "$actions" | menu -p "$chosen:")
+[ -n "$action" ] || exit 0
+
+# One `monitor = ` line per known output: the chosen one as selected, the other
+# active ones at their current position, disabled ones stay disabled. Positions
+# are in layout pixels, so sizes are divided by the output scale.
+lines=$(jq -r --arg c "$chosen" --arg a "$action" --arg t "${action##* }" '
+	def keep: "\(.name),preferred,\(.x)x\(.y),\(.scale)";
+	def off: "\(.name),disable";
+	. as $all
+	| ($all[] | select(.name == $c)) as $C
+	| ($all | map(select(.disabled == false and .name != $c))) as $others
+	| if $a == "Disable" then
+		$all[] | if .name == $c then off
+			elif .disabled then off
+			else keep end
+	  elif $a == "Alone" then
+		$all[] | if .name == $c then "\($C.name),preferred,0x0" else off end
+	  elif $a == "Primary" then
+		$all[] | if .disabled then off else keep end
+	  else
+		($others[] | select(.name == $t)) as $T
+		| (($C.width / $C.scale | floor)) as $cw0
+		| (($C.height / $C.scale | floor)) as $ch0
+		| ($T.width / $T.scale | floor) as $tw
+		| ($T.height / $T.scale | floor) as $th
+		| (if $cw0 > 0 then $cw0 else $tw end) as $cw
+		| (if $ch0 > 0 then $ch0 else $th end) as $ch
+		| (if $a == "Right of \($t)" then "\($T.x + $tw)x\($T.y)"
+			elif $a == "Left of \($t)" then "\($T.x - $cw)x\($T.y)"
+			elif $a == "Above \($t)" then "\($T.x)x\($T.y - $ch)"
+			else "\($T.x)x\($T.y + $th)" end) as $pos
+		| "\($C.name),preferred,\($pos)",
+		  ($others[] | keep),
+		  ($all[] | select(.disabled and .name != $c) | off)
+	  end' <<<"$monitors")
+
+batch=()
+while IFS= read -r line; do
+	batch+=("keyword monitor \"$line\"")
+done <<<"$lines"
+hyprctl --batch "${batch[@]}"
+hyprctl reload
+
+if [ "$action" = Primary ]; then
+	hyprctl dispatch focusmonitor "$chosen" >/dev/null
+fi

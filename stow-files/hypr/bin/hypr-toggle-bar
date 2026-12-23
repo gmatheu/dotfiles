@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# usage: hypr-toggle-bar [top|all]
+# Waybar's default SIGUSR1 action is toggling the visibility of every bar of that instance.
+set -euo pipefail
+
+case "${1:-}" in
+top) pkill -USR1 -f 'waybar -c .*overlay\.jsonc' ;;
+all) pkill -USR1 -x waybar ;;
+*)
+	echo "usage: ${0##*/} [top|all]" >&2
+	exit 1
+	;;
+esac
